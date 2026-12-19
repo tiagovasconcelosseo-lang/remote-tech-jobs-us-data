@@ -18,7 +18,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdro
 .menu{margin-left:auto;display:flex;align-items:center;gap:26px;font-weight:700;font-size:15px}.menu a{text-decoration:none;color:#3A4260}
 .btn{display:inline-block;background:#0A7A4A;color:#fff!important;text-decoration:none;font-weight:800;padding:11px 20px;border-radius:999px;box-shadow:0 8px 20px rgba(10,122,74,.30)}
 main{max-width:1140px;margin:auto;padding:28px 24px 10px}
-.hero{background:linear-gradient(135deg,#EAF7EF,#FFF6DE);border:1px solid #E4EAD9;border-radius:28px;padding:52px 44px;text-align:center;box-shadow:0 18px 44px rgba(20,26,46,.07)}
+.hero{background:none;border:0;border-radius:0;padding:24px 0 4px;box-shadow:none;text-align:center;box-shadow:0 18px 44px rgba(20,26,46,.07)}
 .pill{display:inline-block;background:#fff;border:1px solid #DCE8D8;color:#0A7A4A;font-weight:800;font-size:13px;padding:7px 14px;border-radius:999px}
 h1{font-size:56px;line-height:1.04;letter-spacing:-.035em;margin:20px 0 14px}h1 .g{color:#0A7A4A}
 .sub{color:#5A627E;font-size:18px;max-width:640px;margin:0 auto}
