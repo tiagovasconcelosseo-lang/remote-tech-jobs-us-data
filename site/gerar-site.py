@@ -55,7 +55,7 @@ h2.sec{font-size:28px;letter-spacing:-.02em;margin:40px 0 4px}.muted{color:#6B72
 """
 def page(title, desc, body, url=""):
     canon = f'<link rel="canonical" href="{url}">' if url else ""
-    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="WVjEukg1083s_BBgimOKMzPYL_wZ76Fxa0WEyqKc9yc"><meta name="viewport" content="width=device-width,initial-scale=1">'
       f'<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">{canon}'
       f'<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><style>{CSS}</style></head><body>'
       f'<header><div class="nav"><a class="logo" href="{BASE}/"><span class="mark">💼</span><span>Remote Tech Jobs<small>US Salary</small></span></a>'
