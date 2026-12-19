@@ -1,4 +1,217 @@
 {
- "generated_at": "2026-12-19T15:07:17.286583+00:00",
- "new": []
+ "generated_at": "2026-12-19T15:25:54.904640+00:00",
+ "new": [
+  {
+   "id": "gh-8443733",
+   "title": "Software Engineer",
+   "company": "Coinbase",
+   "location": "Remote - USA",
+   "salary": "$128k\u2013$151k",
+   "skills": [],
+   "posted": "2026-12-18",
+   "apply": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-5011452008",
+   "title": "Senior Full Stack Engineer",
+   "company": "Nourish",
+   "location": "New York, NY / Remote",
+   "salary": null,
+   "skills": [
+    "Full Stack"
+   ],
+   "posted": "2026-12-18",
+   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5011452008",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8240355",
+   "title": "Staff Machine Learning Engineer",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Remote, US",
+   "salary": "$189k\u2013$389k",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted": "2026-12-18",
+   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-4518781009",
+   "title": "Embedded Software Engineer \u2013 Launch Systems",
+   "company": "Voyager Technologies",
+   "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote",
+   "salary": "$101k\u2013$202k",
+   "skills": [],
+   "posted": "2026-12-18",
+   "apply": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8205139",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "Remote - DC",
+   "salary": "$165k\u2013$295k",
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-16",
+   "apply": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8204549003",
+   "title": "Technical Success Manager, Threat Services",
+   "company": "SentinelOne",
+   "location": "United States - Remote",
+   "salary": "$132k\u2013$182k",
+   "skills": [],
+   "posted": "2026-12-16",
+   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8204549003",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8473186",
+   "title": "VP, Engineering",
+   "company": "Mozilla",
+   "location": "Remote",
+   "salary": "$265k\u2013$300k",
+   "skills": [],
+   "posted": "2026-12-15",
+   "apply": "https://job-boards.greenhouse.io/mozilla/jobs/8473186",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8981367002",
+   "title": "Senior Technical Support Engineer",
+   "company": "Ping Identity",
+   "location": "USA - Remote ",
+   "salary": "$80k\u2013$100k",
+   "skills": [],
+   "posted": "2026-12-15",
+   "apply": "https://job-boards.greenhouse.io/pingidentity/jobs/8981367002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7917880",
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "location": "Remote - US",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-15",
+   "apply": "https://stripe.com/jobs/search?gh_jid=7917880",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7547350003",
+   "title": "Staff Motion Planning Engineer",
+   "company": "Motional",
+   "location": "Boston, Massachusetts, United States; Remote U.S.",
+   "salary": "$205k\u2013$272k",
+   "skills": [],
+   "posted": "2026-12-14",
+   "apply": "https://motional.com/open-positions/?gh_jid=7547350003#/7547350003",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8400056",
+   "title": "Staff Product Manager, Agentic Ads Buying",
+   "company": "Reddit",
+   "location": "Remote - United States",
+   "salary": "$217k\u2013$303k",
+   "skills": [
+    "Product"
+   ],
+   "posted": "2026-12-13",
+   "apply": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8083556",
+   "title": "Solutions Architect",
+   "company": "phData",
+   "location": "US - Remote",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-09",
+   "apply": "https://www.phdata.io/jobs?gh_jid=8083556",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8155412",
+   "title": "Sr. Solutions Architect",
+   "company": "phData",
+   "location": "US - Remote",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-09",
+   "apply": "https://www.phdata.io/jobs?gh_jid=8155412",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8236862",
+   "title": "Principal Product Manager",
+   "company": "Twilio",
+   "location": "Remote - US",
+   "salary": null,
+   "skills": [
+    "Product"
+   ],
+   "posted": "2026-12-09",
+   "apply": "https://job-boards.greenhouse.io/twilio/jobs/8236862",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8969654002",
+   "title": "Metro Field Engineer",
+   "company": "ChargePoint",
+   "location": "US-CA-Remote",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-02",
+   "apply": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8969654002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8265977",
+   "title": "Staff Data Scientist, Firefox",
+   "company": "Mozilla",
+   "location": "Remote US",
+   "salary": "$163k\u2013$218k",
+   "skills": [
+    "Data"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://job-boards.greenhouse.io/mozilla/jobs/8265977",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-4488411009",
+   "title": "Resident Engineer",
+   "company": "Vailexa",
+   "location": "Remote",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-11-10",
+   "apply": "https://job-boards.greenhouse.io/vailexa/jobs/4488411009",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-5249763007",
+   "title": "Senior Outbound Product Manager",
+   "company": "Harness",
+   "location": "U.S. (Remote)",
+   "salary": "$185k\u2013$235k",
+   "skills": [
+    "Product"
+   ],
+   "posted": "2026-10-30",
+   "apply": "https://www.harness.io/company/jobs/apply?gh_jid=5249763007&gh_jid=5249763007",
+   "source": "Greenhouse"
+  }
+ ]
 }
