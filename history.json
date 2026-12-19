@@ -223,5 +223,13 @@
   "expired_removed": 862,
   "companies_ok": 500,
   "seconds": 13.7
+ },
+ {
+  "at": "2026-12-19T16:11:18.787655+00:00",
+  "total": 3707,
+  "new": 19,
+  "expired_removed": 862,
+  "companies_ok": 500,
+  "seconds": 10.0
  }
 ]
