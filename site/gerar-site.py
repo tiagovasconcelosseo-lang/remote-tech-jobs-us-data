@@ -72,13 +72,13 @@ def main(out):
         t = j.get("title", ""); c = j.get("company", ""); sal = j.get("salary") or j.get("salary_text") or ""
         s = slug(t + "-" + c); url = f"{BASE}/jobs/{s}.html"; urls.append(url)
         initial = html.escape((c.strip()[:1] or "R").upper())
-        cards += (f'<article class="card">" + avatar(c, initial) + "<div class="info"><h3><a href="jobs/{s}.html">{html.escape(t)}</a></h3>'
+        cards += (f'<article class="card">' + avatar(c, initial) + f'<div class="info"><h3><a href="jobs/{s}.html">{html.escape(t)}</a></h3>'
           f'<div class="muted">{html.escape(c)} · Remote · US</div></div>'
           + (f'<div class="sal">{html.escape(str(sal))}</div>' if sal else "") + f'<a class="apply" href="jobs/{s}.html">Apply</a></article>')
         schema = {"@context": "https://schema.org", "@type": "JobPosting", "title": t, "hiringOrganization": {"@type": "Organization", "name": c}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "US"}, "datePosted": j.get("posted", ""), "description": f"{t} remote job at {c}. Salary upfront."}
         apply = j.get("apply") or j.get("apply_url") or j.get("url") or APP
         body = (f'<p><a href="../index.html" style="color:#0A7A4A;font-weight:800;text-decoration:none">← Back to all jobs</a></p>'
-          f'<article class="card">" + avatar(c, initial) + "<div class="info"><h1 style="font-size:34px;margin:0">{html.escape(t)}</h1><div class="muted">{html.escape(c)} · Remote · US</div></div>'
+          f'<article class="card">' + avatar(c, initial) + f'<div class="info"><h1 style="font-size:34px;margin:0">{html.escape(t)}</h1><div class="muted">{html.escape(c)} · Remote · US</div></div>'
           + (f'<div class="sal">{html.escape(str(sal))}</div>' if sal else "") + '</article>'
           f'<p style="font-size:17px;line-height:1.6">Remote US tech role at {html.escape(c)} with salary upfront. Apply directly, or get fresh matches every day in the free iOS app.</p>'
           f'<p><a class="btn" href="{html.escape(str(apply))}">Apply now</a> <a class="btn" style="background:#141A2E" href="{APP}">Get the free app</a></p>'
