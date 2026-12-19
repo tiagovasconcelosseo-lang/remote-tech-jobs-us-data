@@ -69,8 +69,8 @@ jobs:
           cp "$GITHUB_WORKSPACE/coletor/new.json" new.json
           cp "$GITHUB_WORKSPACE/app/www/logos.json" logos.json
           cp "$GITHUB_WORKSPACE/coletor/history.json" history.json
-          cp "$GITHUB_WORKSPACE/hospedagem/index.html" index.html
-          git add jobs.json logos.json new.json history.json index.html
+          python3 "$GITHUB_WORKSPACE/site/gerar-site.py" /tmp/site && cp /tmp/site/index.html index.html && cp /tmp/site/sitemap.xml sitemap.xml && cp /tmp/site/robots.txt robots.txt && rm -rf jobs && cp -r /tmp/site/jobs jobs
+          git add jobs.json logos.json new.json history.json index.html sitemap.xml robots.txt jobs
           if git diff --cached --quiet; then
             echo "sem mudanca, nada a publicar"
           else
