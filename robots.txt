@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tiagovasconcelosseo-lang.github.io/remote-tech-jobs-us-data/sitemap.xml

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-19T06:52:24.555934+00:00",
+ "generated_at": "2026-12-19T12:07:59.448156+00:00",
  "new": [
   {
-   "id": "ab-be443aee-91f8-4f7f-af8d-975e15f4b319",
-   "title": "Senior Integration Support Engineering Specialist",
-   "company": "MeridianLink",
-   "location": "US Remote",
-   "salary": "$62,696 \u2013 $80,000",
+   "id": "gh-7377101",
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "location": "Seattle, WA, Remote-US",
+   "salary": null,
    "skills": [],
-   "posted": "2026-12-19",
-   "apply": "https://jobs.ashbyhq.com/meridianlink/be443aee-91f8-4f7f-af8d-975e15f4b319/application",
-   "source": "Ashby"
+   "posted": "2026-12-15",
+   "apply": "https://stripe.com/jobs/search?gh_jid=7377101",
+   "source": "Greenhouse"
   }
  ]
 }
