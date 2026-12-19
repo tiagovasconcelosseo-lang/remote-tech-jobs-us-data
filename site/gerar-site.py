@@ -7,7 +7,7 @@ APP = "https://apps.apple.com/app/id6849393719"
 BASE = "https://tiagovasconcelosseo-lang.github.io/remote-tech-jobs-us-data"
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:80]
 def logo_url(c): n=c.strip().lower().replace(' ',''); d=n if re.search(r'\.(ai|io|com|co|dev|app)$',n) else re.sub(r'[^a-z0-9]','',n)+'.com'; return 'https://www.google.com/s2/favicons?domain='+d+'&sz=128'
-def avatar(c,initial,url=None): return '<div class="avatar"><img src="'+(url or logo_url(c))+'" alt="'+html.escape(c)+' logo" loading="lazy" onerror="this.outerHTML='💼'"></div>'
+def avatar(c,initial,url=None): return '<div class="avatar"><img src="'+(url or logo_url(c))+'" alt="'+html.escape(c)+' logo" loading="lazy" onerror=this.remove()></div>'
 CSS = """
 *{box-sizing:border-box}body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#FAF7F0;color:#141A2E;margin:0}a{color:inherit}
 header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #EDE6D6}
