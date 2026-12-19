@@ -1,0 +1,77 @@
+name: Coletar vagas (15 min)
+
+# Roda o coletor de graca no GitHub Actions e publica jobs.json na branch
+# "data" (servida pelo GitHub Pages). Sem servidor, sem chave, sem token de IA.
+# Instrucoes completas: hospedagem/README-HOSPEDAGEM.md
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # a cada 15 minutos (UTC; o GitHub pode atrasar alguns min)
+  workflow_dispatch: {}       # botao "Run workflow" p/ rodar na hora
+
+concurrency:
+  group: collect-jobs
+  cancel-in-progress: false
+
+permissions:
+  contents: write             # so p/ publicar na branch data
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Recupera a coleta anterior da branch data (p/ detectar vagas novas)
+      - name: Restaurar estado anterior
+        run: |
+          git fetch origin data --depth=1 || true
+          if git rev-parse --verify origin/data >/dev/null 2>&1; then
+            git show origin/data:jobs.json > app/www/jobs.json || true
+            git show origin/data:history.json > coletor/history.json || true
+          fi
+
+      - name: Coletar vagas direto das empresas
+        run: |
+          python3 coletor/collect.py | tee /tmp/collect.log
+          { echo '### Coleta de vagas'; echo '```'; head -1 /tmp/collect.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      # Nunca publica lista vazia/quebrada por cima da boa
+      - name: Conferir jobs.json
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open("app/www/jobs.json"))
+          assert d["total"] > 100, f"total suspeito: {d['total']}"
+          assert d["companies_ok"] >= d["companies_total"] * 0.8, "muitas empresas falharam"
+          print("ok:", d["total"], "vagas,", d["companies_ok"], "empresas,",
+                d.get("expired_removed", 0), "removidas por >60 dias")
+          PY
+
+      - name: Publicar na branch data (GitHub Pages)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git rev-parse --verify origin/data >/dev/null 2>&1; then
+            git worktree add /tmp/data origin/data
+            cd /tmp/data && git checkout -B data
+          else
+            git worktree add --detach /tmp/data
+            cd /tmp/data && git checkout --orphan data && git rm -rf . >/dev/null 2>&1 || true
+          fi
+          cp "$GITHUB_WORKSPACE/app/www/jobs.json" jobs.json
+          cp "$GITHUB_WORKSPACE/coletor/new.json" new.json
+          cp "$GITHUB_WORKSPACE/coletor/history.json" history.json
+          cp "$GITHUB_WORKSPACE/hospedagem/index.html" index.html
+          git add jobs.json new.json history.json index.html
+          if git diff --cached --quiet; then
+            echo "sem mudanca, nada a publicar"
+          else
+            git commit -m "vagas $(date -u +%FT%TZ)"
+            git push origin data
+          fi
