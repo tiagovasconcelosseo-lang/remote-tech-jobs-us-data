@@ -117,6 +117,53 @@ def from_ashby(slug, name):
 
 FETCH={"greenhouse":from_greenhouse,"lever":from_lever,"ashby":from_ashby}
 
+# Logo oficial: as APIs de vagas nao entregam logo, mas a pagina publica de
+# carreiras da empresa (no sistema dela) expoe a logo oficial no og:image /
+# org-theme-logo, hospedada no CDN do proprio ATS. Guardamos so a URL
+# (hotlink, sem copiar arquivo), com cache de 30 dias e teto por coleta
+# para nao pesar a rodada de 10-15 min. Sem logo -> app usa a inicial.
+BOARD_URL={"greenhouse":"https://job-boards.greenhouse.io/{slug}",
+           "lever":"https://jobs.lever.co/{slug}",
+           "ashby":"https://jobs.ashbyhq.com/{slug}"}
+LOGO_HOST_OK=("greenhouse.io","lever-client-logos","ashbyhq.com","ashbyprd.com")
+LOGO_CACHE=ROOT/"coletor/logos.json"
+LOGO_MAX_REFRESH=60
+
+def fetch_logo(c):
+    url=BOARD_URL[c["ats"]].format(slug=c["slug"])
+    req=urllib.request.Request(url,headers=UA)
+    with urllib.request.urlopen(req,timeout=20) as r:
+        page=r.read(400000).decode("utf-8","ignore")
+    m=(re.search(r'org-theme-logo/[^"\' ]+',page)
+       or re.search(r'property="og:image"\s+content="([^"]+)"',page)
+       or re.search(r'content="([^"]+)"\s+property="og:image"',page))
+    if not m: return None
+    logo=html.unescape(m.group(1) if m.lastindex else "https://app.ashbyhq.com/api/images/"+m.group(0))
+    if not logo.startswith("https://") or not any(h in logo for h in LOGO_HOST_OK):
+        return None
+    return logo
+
+def refresh_logos(companies):
+    cache={}
+    if LOGO_CACHE.exists():
+        try: cache=json.loads(LOGO_CACHE.read_text())
+        except Exception: cache={}
+    today=datetime.now(timezone.utc).date()
+    stale=[]
+    for c in companies:
+        e=cache.get(f'{c["ats"]}:{c["slug"]}')
+        if not e or (today-datetime.fromisoformat(e["checked"]).date()).days>=30:
+            stale.append(c)
+    def one(c):
+        try: return c,fetch_logo(c)
+        except Exception: return c,None
+    with ThreadPoolExecutor(max_workers=20) as ex:
+        for c,logo in ex.map(one,stale[:LOGO_MAX_REFRESH]):
+            cache[f'{c["ats"]}:{c["slug"]}']=dict(url=logo,checked=today.isoformat(),name=c["name"])
+    LOGO_CACHE.write_text(json.dumps(cache,indent=0,sort_keys=True))
+    return {c["name"]:(cache.get(f'{c["ats"]}:{c["slug"]}') or {}).get("url") for c in companies}
+
+
 def collect():
     jobs, ok, fail = [], [], []
     def one(c):
@@ -147,7 +194,8 @@ def main():
         except Exception: pass
     new=[j for j in jobs if j["id"] not in prev_ids] if prev_ids else []
     now=datetime.now(timezone.utc).isoformat()
-    payload=dict(generated_at=now, total=len(jobs), companies_ok=len(ok),
+    logos={k:v for k,v in refresh_logos(COMPANIES).items() if v and any(j["company"]==k for j in jobs)}
+    payload=dict(generated_at=now, total=len(jobs), companies_ok=len(ok), logos=logos,
                  companies_total=len(COMPANIES), new_since_last=len(new),
                  max_age_days=MAX_AGE_DAYS, expired_removed=expired, jobs=jobs)
     prev_path.write_text(json.dumps(payload))
