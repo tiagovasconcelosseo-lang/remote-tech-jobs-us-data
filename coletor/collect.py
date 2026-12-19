@@ -134,9 +134,12 @@ def fetch_logo(c):
     req=urllib.request.Request(url,headers=UA)
     with urllib.request.urlopen(req,timeout=20) as r:
         page=r.read(400000).decode("utf-8","ignore")
+    page=page.replace('\\/','/')
     m=(re.search(r'org-theme-logo/[^"\' ]+',page)
        or re.search(r'property="og:image"\s+content="([^"]+)"',page)
-       or re.search(r'content="([^"]+)"\s+property="og:image"',page))
+       or re.search(r'content="([^"]+)"\s+property="og:image"',page)
+       or re.search(r'name="twitter:image"\s+content="([^"]+)"',page)
+       or re.search(r'rel="(?:shortcut )?icon"[^>]*href="([^"]+)"',page))
     if not m: return None
     logo=html.unescape(m.group(1) if m.lastindex else "https://app.ashbyhq.com/api/images/"+m.group(0))
     if not logo.startswith("https://") or not any(h in logo for h in LOGO_HOST_OK):
@@ -152,7 +155,8 @@ def refresh_logos(companies):
     stale=[]
     for c in companies:
         e=cache.get(f'{c["ats"]}:{c["slug"]}')
-        if not e or (today-datetime.fromisoformat(e["checked"]).date()).days>=30:
+        # sem logo tenta de novo no dia seguinte; com logo, cache de 30 dias
+        if not e or (today-datetime.fromisoformat(e["checked"]).date()).days>=(30 if e.get("url") else 1):
             stale.append(c)
     def one(c):
         try: return c,fetch_logo(c)
@@ -199,6 +203,7 @@ def main():
                  companies_total=len(COMPANIES), new_since_last=len(new),
                  max_age_days=MAX_AGE_DAYS, expired_removed=expired, jobs=jobs)
     prev_path.write_text(json.dumps(payload))
+    (ROOT/"app/www/logos.json").write_text(json.dumps(logos,sort_keys=True))
     (ROOT/"coletor/new.json").write_text(json.dumps(dict(generated_at=now,new=new),indent=1))
     hist_path=ROOT/"coletor/history.json"
     hist=json.loads(hist_path.read_text()) if hist_path.exists() else []
