@@ -6,6 +6,8 @@ ROOT = Path(__file__).resolve().parent.parent
 APP = "https://apps.apple.com/app/id6849393719"
 BASE = "https://tiagovasconcelosseo-lang.github.io/remote-tech-jobs-us-data"
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:80]
+def logo_url(c): n=c.strip().lower().replace(' ',''); d=n if re.search(r'\.(ai|io|com|co|dev|app)$',n) else re.sub(r'[^a-z0-9]','',n)+'.com'; return 'https://www.google.com/s2/favicons?domain='+d+'&sz=128'
+def avatar(c,initial): return '<div class="avatar">'+initial+'<img src="'+logo_url(c)+'" alt="'+html.escape(c)+' logo" loading="lazy" onerror="this.remove()"></div>'
 CSS = """
 *{box-sizing:border-box}body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#FAF7F0;color:#141A2E;margin:0}a{color:inherit}
 header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #EDE6D6}
@@ -48,7 +50,7 @@ h2.sec{font-size:28px;letter-spacing:-.02em;margin:40px 0 4px}.muted{color:#6B72
 .mini{background:#fff;border:1px solid #EDE6D6;border-radius:16px;padding:13px;margin:9px 0;display:flex;gap:11px;align-items:center;box-shadow:0 6px 18px rgba(20,26,46,.05);text-align:left}
 .mini .avatar{width:40px;height:40px;border-radius:11px;font-size:17px}.mini b{font-size:13px;line-height:1.2;display:block}.mini span{font-size:11px;color:#6B7280}.mini .ms{color:#0A7A4A;font-weight:900;font-size:12px}
 .tabbar{margin-top:auto;background:#fff;border-top:1px solid #EDE6D6;margin-left:-16px;margin-right:-16px;margin-bottom:-12px;padding:11px 22px 16px;display:flex;justify-content:space-between;font-size:19px}.tabbar .on{color:#0A7A4A}
-footer{text-align:center;color:#8A8FA3;padding:34px 20px 44px;font-size:14px}
+.avatar{position:relative;overflow:hidden;background:#fff;border:1px solid #EDE6D6;color:#0A7A4A}.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:7px;background:#fff}footer{text-align:center;color:#8A8FA3;padding:34px 20px 44px;font-size:14px}
 @media(max-width:760px){h1{font-size:38px}.menu a:not(.btn){display:none}.hero{padding:36px 22px}.stats{gap:28px}.card{flex-wrap:wrap}.appbanner{flex-direction:column;text-align:center;padding:40px 26px}.appbanner p{margin:auto}.phone{transform:none}}
 """
 def page(title, desc, body, url=""):
@@ -70,13 +72,13 @@ def main(out):
         t = j.get("title", ""); c = j.get("company", ""); sal = j.get("salary") or j.get("salary_text") or ""
         s = slug(t + "-" + c); url = f"{BASE}/jobs/{s}.html"; urls.append(url)
         initial = html.escape((c.strip()[:1] or "R").upper())
-        cards += (f'<article class="card"><div class="avatar">{initial}</div><div class="info"><h3><a href="jobs/{s}.html">{html.escape(t)}</a></h3>'
+        cards += (f'<article class="card">" + avatar(c, initial) + "<div class="info"><h3><a href="jobs/{s}.html">{html.escape(t)}</a></h3>'
           f'<div class="muted">{html.escape(c)} · Remote · US</div></div>'
           + (f'<div class="sal">{html.escape(str(sal))}</div>' if sal else "") + f'<a class="apply" href="jobs/{s}.html">Apply</a></article>')
         schema = {"@context": "https://schema.org", "@type": "JobPosting", "title": t, "hiringOrganization": {"@type": "Organization", "name": c}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "US"}, "datePosted": j.get("posted", ""), "description": f"{t} remote job at {c}. Salary upfront."}
         apply = j.get("apply_url") or j.get("url") or APP
         body = (f'<p><a href="../index.html" style="color:#0A7A4A;font-weight:800;text-decoration:none">← Back to all jobs</a></p>'
-          f'<article class="card"><div class="avatar">{initial}</div><div class="info"><h1 style="font-size:34px;margin:0">{html.escape(t)}</h1><div class="muted">{html.escape(c)} · Remote · US</div></div>'
+          f'<article class="card">" + avatar(c, initial) + "<div class="info"><h1 style="font-size:34px;margin:0">{html.escape(t)}</h1><div class="muted">{html.escape(c)} · Remote · US</div></div>'
           + (f'<div class="sal">{html.escape(str(sal))}</div>' if sal else "") + '</article>'
           f'<p style="font-size:17px;line-height:1.6">Remote US tech role at {html.escape(c)} with salary upfront. Apply directly, or get fresh matches every day in the free iOS app.</p>'
           f'<p><a class="btn" href="{html.escape(str(apply))}">Apply now</a> <a class="btn" style="background:#141A2E" href="{APP}">Get the free app</a></p>'
