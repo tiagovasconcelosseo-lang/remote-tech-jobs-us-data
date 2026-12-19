@@ -49,7 +49,8 @@ jobs:
           d = json.load(open("app/www/jobs.json"))
           assert d["total"] > 100, f"total suspeito: {d['total']}"
           assert d["companies_ok"] >= d["companies_total"] * 0.8, "muitas empresas falharam"
-          print("ok:", d["total"], "vagas,", d["companies_ok"], "empresas,",
+          assert len(d.get("logos") or {}) > 100, "feed sem logos: nao publicar"
+          print("ok:", d["total"], "vagas,", d["companies_ok"], "empresas,", len(d["logos"]), "logos,",
                 d.get("expired_removed", 0), "removidas por >60 dias")
           PY
 
@@ -66,9 +67,10 @@ jobs:
           fi
           cp "$GITHUB_WORKSPACE/app/www/jobs.json" jobs.json
           cp "$GITHUB_WORKSPACE/coletor/new.json" new.json
+          cp "$GITHUB_WORKSPACE/app/www/logos.json" logos.json
           cp "$GITHUB_WORKSPACE/coletor/history.json" history.json
           cp "$GITHUB_WORKSPACE/hospedagem/index.html" index.html
-          git add jobs.json new.json history.json index.html
+          git add jobs.json logos.json new.json history.json index.html
           if git diff --cached --quiet; then
             echo "sem mudanca, nada a publicar"
           else
