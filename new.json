@@ -1,50 +1,17 @@
 {
- "generated_at": "2026-12-19T17:40:39.800099+00:00",
+ "generated_at": "2026-12-19T20:35:35.871842+00:00",
  "new": [
   {
-   "id": "ab-4f65c6ba-7118-4636-875e-121cdee1b298",
-   "title": "CTO / Technical Lead",
-   "company": "Clera",
-   "location": "Austin",
-   "salary": "$80K \u2013 $130K",
-   "skills": [],
-   "posted": "2026-12-19",
-   "apply": "https://jobs.ashbyhq.com/Clera/4f65c6ba-7118-4636-875e-121cdee1b298/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-232afec3-81c5-4ac8-8a89-a5b61e18cf00",
-   "title": "Senior Agent Engineer",
+   "id": "ab-9f943409-db48-4193-995c-c1974663c1fc",
+   "title": "Technical Program Manager, Product and Research",
    "company": "Clera",
    "location": "Palo Alto",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-19",
-   "apply": "https://jobs.ashbyhq.com/Clera/232afec3-81c5-4ac8-8a89-a5b61e18cf00/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-bc41aaa4-5c15-4006-91d9-d7cffe19e509",
-   "title": "Member of Technical Staff",
-   "company": "Clera",
-   "location": "New York",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-19",
-   "apply": "https://jobs.ashbyhq.com/Clera/bc41aaa4-5c15-4006-91d9-d7cffe19e509/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-72b02c08-6ca4-48d6-903a-3b3636bc93ee",
-   "title": "Data Scientist",
-   "company": "Clera",
-   "location": "New York",
-   "salary": "$120K \u2013 $180K",
+   "salary": "$250K \u2013 $500K",
    "skills": [
-    "Data"
+    "Product"
    ],
    "posted": "2026-12-19",
-   "apply": "https://jobs.ashbyhq.com/Clera/72b02c08-6ca4-48d6-903a-3b3636bc93ee/application",
+   "apply": "https://jobs.ashbyhq.com/Clera/9f943409-db48-4193-995c-c1974663c1fc/application",
    "source": "Ashby"
   }
  ]
