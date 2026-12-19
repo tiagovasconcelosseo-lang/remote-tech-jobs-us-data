@@ -7,7 +7,7 @@ APP = "https://apps.apple.com/app/id6849393719"
 BASE = "https://tiagovasconcelosseo-lang.github.io/remote-tech-jobs-us-data"
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:80]
 def logo_url(c): n=c.strip().lower().replace(' ',''); d=n if re.search(r'\.(ai|io|com|co|dev|app)$',n) else re.sub(r'[^a-z0-9]','',n)+'.com'; return 'https://www.google.com/s2/favicons?domain='+d+'&sz=128'
-def avatar(c,initial): return '<div class="avatar">'+initial+'<img src="'+logo_url(c)+'" alt="'+html.escape(c)+' logo" loading="lazy" onerror="this.remove()"></div>'
+def avatar(c,initial): return '<div class="avatar"><img src="'+logo_url(c)+'" alt="'+html.escape(c)+' logo" loading="lazy" onerror="this.outerHTML='💼'"></div>'
 CSS = """
 *{box-sizing:border-box}body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#FAF7F0;color:#141A2E;margin:0}a{color:inherit}
 header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #EDE6D6}
@@ -76,7 +76,7 @@ def main(out):
           f'<div class="muted">{html.escape(c)} · Remote · US</div></div>'
           + (f'<div class="sal">{html.escape(str(sal))}</div>' if sal else "") + f'<a class="apply" href="jobs/{s}.html">Apply</a></article>')
         schema = {"@context": "https://schema.org", "@type": "JobPosting", "title": t, "hiringOrganization": {"@type": "Organization", "name": c}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "US"}, "datePosted": j.get("posted", ""), "description": f"{t} remote job at {c}. Salary upfront."}
-        apply = j.get("apply_url") or j.get("url") or APP
+        apply = j.get("apply") or j.get("apply_url") or j.get("url") or APP
         body = (f'<p><a href="../index.html" style="color:#0A7A4A;font-weight:800;text-decoration:none">← Back to all jobs</a></p>'
           f'<article class="card">" + avatar(c, initial) + "<div class="info"><h1 style="font-size:34px;margin:0">{html.escape(t)}</h1><div class="muted">{html.escape(c)} · Remote · US</div></div>'
           + (f'<div class="sal">{html.escape(str(sal))}</div>' if sal else "") + '</article>'
