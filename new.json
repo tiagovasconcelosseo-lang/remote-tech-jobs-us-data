@@ -1,28 +1,98 @@
 {
- "generated_at": "2026-12-21T01:35:58.619518+00:00",
+ "generated_at": "2026-12-21T07:56:46.243566+00:00",
  "new": [
   {
-   "id": "ab-96da536f-20e0-4506-8d95-7639bd88405e",
-   "title": "Senior Software Engineer",
-   "company": "Clera",
-   "location": "remote",
-   "salary": "$150K \u2013 $240K",
-   "skills": [],
-   "posted": "2026-12-20",
-   "apply": "https://jobs.ashbyhq.com/Clera/96da536f-20e0-4506-8d95-7639bd88405e/application",
-   "source": "Ashby"
+   "id": "gh-4728513005",
+   "title": "Application Security Engineer",
+   "company": "Glean",
+   "location": "Remote - US",
+   "salary": "$185k\u2013$260k",
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-21",
+   "apply": "https://job-boards.greenhouse.io/gleanwork/jobs/4728513005",
+   "source": "Greenhouse"
   },
   {
-   "id": "gh-7982331",
+   "id": "gh-4717716005",
+   "title": "Resident Solutions Architect",
+   "company": "Glean",
+   "location": "Remote - US",
+   "salary": "$170k\u2013$240k",
+   "skills": [],
+   "posted": "2026-12-21",
+   "apply": "https://job-boards.greenhouse.io/gleanwork/jobs/4717716005",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8205139",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "Remote - DC",
+   "salary": "$165k\u2013$295k",
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-16",
+   "apply": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8204549003",
+   "title": "Technical Success Manager, Threat Services",
+   "company": "SentinelOne",
+   "location": "United States - Remote",
+   "salary": "$132k\u2013$182k",
+   "skills": [],
+   "posted": "2026-12-16",
+   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8204549003",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7917880",
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "location": "Remote - US",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-15",
+   "apply": "https://stripe.com/jobs/search?gh_jid=7917880",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7547350003",
+   "title": "Staff Motion Planning Engineer",
+   "company": "Motional",
+   "location": "Boston, Massachusetts, United States; Remote U.S.",
+   "salary": "$205k\u2013$272k",
+   "skills": [],
+   "posted": "2026-12-14",
+   "apply": "https://motional.com/open-positions/?gh_jid=7547350003#/7547350003",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8969654002",
+   "title": "Metro Field Engineer",
+   "company": "ChargePoint",
+   "location": "US-CA-Remote",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-02",
+   "apply": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8969654002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7960413",
    "title": "Specialist Seller, Enterprise Core (AI Products)",
    "company": "Samsara",
-   "location": "Remote - NY",
+   "location": "Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX",
    "salary": "$222k\u2013$278k",
    "skills": [
     "AI"
    ],
    "posted": "2026-12-02",
-   "apply": "https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331",
+   "apply": "https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413",
    "source": "Greenhouse"
   }
  ]
