@@ -1,41 +1,104 @@
 {
- "generated_at": "2026-12-22T06:58:49.672837+00:00",
+ "generated_at": "2026-12-22T14:55:32.406398+00:00",
  "new": [
   {
-   "id": "lv-48573629-dcd8-4540-89a4-10a3657b638e",
-   "title": "Staff Software Engineer - Procurement Integrations",
-   "company": "Agiloft",
-   "location": "United States",
+   "id": "gh-6131171004",
+   "title": "Senior Site Reliability Engineer",
+   "company": "Alpaca",
+   "location": "Remote - Americas",
    "salary": null,
    "skills": [],
    "posted": "2026-12-22",
-   "apply": "https://jobs.lever.co/agiloft/48573629-dcd8-4540-89a4-10a3657b638e/apply",
-   "source": "Lever"
+   "apply": "https://job-boards.greenhouse.io/alpaca/jobs/6131171004",
+   "source": "Greenhouse"
   },
   {
-   "id": "gh-4318337009",
-   "title": "Capture Engineer",
-   "company": "Nava PBC",
-   "location": "Remote",
-   "salary": "$119k\u2013$147k",
+   "id": "gh-6290796004",
+   "title": "Staff Data Engineer",
+   "company": "Alpaca",
+   "location": "Remote - Americas ",
+   "salary": null,
+   "skills": [
+    "Data"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://job-boards.greenhouse.io/alpaca/jobs/6290796004",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8996777002",
+   "title": "Architectural Assessor II",
+   "company": "CannonDesign",
+   "location": "Buffalo, NY; Chicago, IL; Denver, CO; Houston, TX; United States - Remote",
+   "salary": "$61k\u2013$79k",
    "skills": [],
    "posted": "2026-12-22",
-   "apply": "https://job-boards.greenhouse.io/navapbc/jobs/4318337009",
+   "apply": "http://www.cannondesign.com/careers/?gh_jid=8996777002",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8474066",
-   "title": "Sr. Technical Program Manager",
-   "company": "Pinterest",
-   "location": "Palo Alto, CA, US; Remote, US",
-   "salary": "$123k\u2013$254k",
+   "id": "gh-4971901101",
+   "title": "Data Center Operations Manager (Trading Infrastructure)",
+   "company": "Eqvilent",
+   "location": "Remote",
+   "salary": null,
+   "skills": [
+    "Data"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://www.eqvilent.com/careers?gh_jid=4971901101",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-4765233005",
+   "title": "Bilingual Supplemental Security Income (SSI) Specialist",
+   "company": "Imagine Pediatrics",
+   "location": "United States (Remote)",
+   "salary": null,
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://job-boards.greenhouse.io/imaginepediatrics/jobs/4765233005",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "ab-92e70fd2-a2ad-4120-8eaf-fdc92d37eea2",
+   "title": "Technical Recruiting Coordinator and Sourcer",
+   "company": "MeridianLink",
+   "location": "US Remote",
+   "salary": "$40 \u2013 $50 per hour",
    "skills": [],
-   "posted": "2026-12-21",
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8474066",
+   "posted": "2026-12-22",
+   "apply": "https://jobs.ashbyhq.com/meridianlink/92e70fd2-a2ad-4120-8eaf-fdc92d37eea2/application",
+   "source": "Ashby"
+  },
+  {
+   "id": "gh-4737774006",
+   "title": "Senior Product Manager - Customer Experience",
+   "company": "ParetoHealth",
+   "location": "Remote",
+   "salary": null,
+   "skills": [
+    "Product"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4737774006",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8407162",
+   "id": "gh-4766522005",
+   "title": "VP of Engineering",
+   "company": "RE:BUILD",
+   "location": "Kalamazoo, MI; United States - Remote",
+   "salary": "$180k\u2013$260k",
+   "skills": [],
+   "posted": "2026-12-22",
+   "apply": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4766522005",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8400056",
    "title": "Staff Product Manager, Agentic Ads Buying",
    "company": "Reddit",
    "location": "Remote - United States",
@@ -43,119 +106,36 @@
    "skills": [
     "Product"
    ],
+   "posted": "2026-12-22",
+   "apply": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8996559002",
+   "title": "Accelerator Mentor (Independent Contractor) - AI & Healthcare  (US, Canada, India, Europe)",
+   "company": "Udacity",
+   "location": "Remote",
+   "salary": null,
+   "skills": [
+    "AI"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://job-boards.greenhouse.io/udacity/jobs/8996559002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7377101",
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "location": "Seattle, WA, Remote-US",
+   "salary": null,
+   "skills": [],
    "posted": "2026-12-21",
-   "apply": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+   "apply": "https://stripe.com/jobs/search?gh_jid=7377101",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8443733",
-   "title": "Software Engineer",
-   "company": "Coinbase",
-   "location": "Remote - USA",
-   "salary": "$128k\u2013$151k",
-   "skills": [],
-   "posted": "2026-12-18",
-   "apply": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8214601003",
-   "title": "Manager, Technical Enablement",
-   "company": "Fivetran",
-   "location": "Remote, Colorado, United States, AMER",
-   "salary": "$150k\u2013$188k",
-   "skills": [],
-   "posted": "2026-12-18",
-   "apply": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5442416008",
-   "title": "Senior Backend Engineer",
-   "company": "Nourish",
-   "location": "San Francisco, CA / Remote",
-   "salary": null,
-   "skills": [
-    "Backend"
-   ],
-   "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5442416008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5011452008",
-   "title": "Senior Full Stack Engineer",
-   "company": "Nourish",
-   "location": "New York, NY / Remote",
-   "salary": null,
-   "skills": [
-    "Full Stack"
-   ],
-   "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5011452008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8240355",
-   "title": "Staff Machine Learning Engineer",
-   "company": "Pinterest",
-   "location": "San Francisco, CA, US; Remote, US",
-   "salary": "$189k\u2013$389k",
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted": "2026-12-18",
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4518781009",
-   "title": "Embedded Software Engineer \u2013 Launch Systems",
-   "company": "Voyager Technologies",
-   "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote",
-   "salary": "$101k\u2013$202k",
-   "skills": [],
-   "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4208658009",
-   "title": "Staff Data Scientist | Modeling",
-   "company": "Machinify",
-   "location": "Remote - US",
-   "salary": null,
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-17",
-   "apply": "https://job-boards.greenhouse.io/machinifyinc/jobs/4208658009",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8204549003",
-   "title": "Technical Success Manager, Threat Services",
-   "company": "SentinelOne",
-   "location": "United States - Remote",
-   "salary": "$132k\u2013$182k",
-   "skills": [],
-   "posted": "2026-12-16",
-   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8204549003",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4757134005",
-   "title": "Manager, Support Engineering",
-   "company": "Tailscale",
-   "location": "Remote (New York, New York, United States)",
-   "salary": "$135k\u2013$224k",
-   "skills": [],
-   "posted": "2026-12-16",
-   "apply": "https://job-boards.greenhouse.io/tailscale/jobs/4757134005",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8310632",
+   "id": "gh-8316004",
    "title": "Staff Product Designer",
    "company": "Twilio",
    "location": "Remote - US",
@@ -163,115 +143,65 @@
    "skills": [
     "Product"
    ],
-   "posted": "2026-12-15",
-   "apply": "https://job-boards.greenhouse.io/twilio/jobs/8310632",
+   "posted": "2026-12-17",
+   "apply": "https://job-boards.greenhouse.io/twilio/jobs/8316004",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-4540773009",
-   "title": "Senior Product Manager",
-   "company": "Machinify",
+   "id": "gh-8236862",
+   "title": "Principal Product Manager",
+   "company": "Twilio",
    "location": "Remote - US",
    "salary": null,
    "skills": [
     "Product"
    ],
-   "posted": "2026-12-14",
-   "apply": "https://job-boards.greenhouse.io/machinifyinc/jobs/4540773009",
+   "posted": "2026-12-09",
+   "apply": "https://job-boards.greenhouse.io/twilio/jobs/8236862",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8275598",
-   "title": "Senior Software Engineer, DevOps",
-   "company": "Tanium",
-   "location": "Remote, US",
-   "salary": "$180k\u2013$270k",
-   "skills": [
-    "DevOps"
-   ],
-   "posted": "2026-12-11",
-   "apply": "https://job-boards.greenhouse.io/tanium/jobs/8275598",
+   "id": "gh-8431792",
+   "title": "Software Engineer",
+   "company": "Coinbase",
+   "location": "Remote - USA",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-03",
+   "apply": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-5072754101",
+   "id": "gh-5043735101",
    "title": "Solution Engineer",
    "company": "NICE",
    "location": "USA - Remote",
    "salary": "$110k\u2013$140k",
    "skills": [],
-   "posted": "2026-12-08",
-   "apply": "https://boards.eu.greenhouse.io/nice/jobs/5072754101?gh_jid=5072754101",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "lv-b41f1c59-1ddb-48d2-a15e-232324535615",
-   "title": "Full Stack Software Engineer",
-   "company": "BHG",
-   "location": "Remote, Florida",
-   "salary": null,
-   "skills": [
-    "Full Stack"
-   ],
-   "posted": "2026-12-05",
-   "apply": "https://jobs.lever.co/bhg-inc/b41f1c59-1ddb-48d2-a15e-232324535615/apply",
-   "source": "Lever"
-  },
-  {
-   "id": "gh-7782401003",
-   "title": "Senior Engineer",
-   "company": "Motional",
-   "location": "Boston, Massachusetts, United States; Remote U.S.",
-   "salary": "$168k\u2013$244k",
-   "skills": [],
    "posted": "2026-12-03",
-   "apply": "https://motional.com/open-positions/?gh_jid=7782401003#/7782401003",
+   "apply": "https://boards.eu.greenhouse.io/nice/jobs/5043735101?gh_jid=5043735101",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8969654002",
+   "id": "gh-8970048002",
    "title": "Metro Field Engineer",
    "company": "ChargePoint",
    "location": "US-CA-Remote",
    "salary": null,
    "skills": [],
    "posted": "2026-12-02",
-   "apply": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8969654002",
+   "apply": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970048002",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-7960413",
-   "title": "Specialist Seller, Enterprise Core (AI Products)",
-   "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX",
-   "salary": "$222k\u2013$278k",
-   "skills": [
-    "AI"
-   ],
+   "id": "gh-8083191003",
+   "title": "Senior Engineer",
+   "company": "Motional",
+   "location": "Pittsburgh, Pennsylvania, United States; Remote U.S.",
+   "salary": "$168k\u2013$214k",
+   "skills": [],
    "posted": "2026-12-02",
-   "apply": "https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5482299008",
-   "title": "Solutions Engineer",
-   "company": "Backblaze External Website",
-   "location": "Remote - US",
-   "salary": "$128k\u2013$144k",
-   "skills": [],
-   "posted": "2026-11-18",
-   "apply": "https://job-boards.greenhouse.io/backblaze/jobs/5482299008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4488411009",
-   "title": "Resident Engineer",
-   "company": "Vailexa",
-   "location": "Remote",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-11-10",
-   "apply": "https://job-boards.greenhouse.io/vailexa/jobs/4488411009",
+   "apply": "https://motional.com/open-positions/?gh_jid=8083191003#/8083191003",
    "source": "Greenhouse"
   }
  ]
