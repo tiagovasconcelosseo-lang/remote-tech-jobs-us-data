@@ -1,222 +1,61 @@
 {
- "generated_at": "2026-12-24T00:57:17.083988+00:00",
+ "generated_at": "2026-12-24T07:18:54.122887+00:00",
  "new": [
   {
-   "id": "ab-bc596750-1822-40d6-98d1-8c4ed926027c",
-   "title": "Senior Product Manager",
-   "company": "1Password",
-   "location": "Remote (United States | Canada)",
-   "salary": null,
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-892b7820-24a9-4d83-baee-c19e99f75ffe",
-   "title": "Dynatrace Administration & Solution Architecture",
-   "company": "Allwyn",
-   "location": "Allwyn US- Remote",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/allwyn-corp/892b7820-24a9-4d83-baee-c19e99f75ffe/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-4738075006",
-   "title": "AI Engineer, Customer Experience",
-   "company": "Boulevard",
-   "location": "Remote - USA",
-   "salary": "$140k\u2013$175k",
-   "skills": [
-    "AI"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/boulevard/jobs/4738075006",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5336078007",
-   "title": "Data Engineering Technical Lead",
-   "company": "Capital Technology Group",
+   "id": "gh-8974855002",
+   "title": "Data and Analytics Analyst",
+   "company": "New Era Technology",
    "location": "Remote",
-   "salary": null,
+   "salary": "$65k\u2013$80k",
    "skills": [
     "Data"
    ],
-   "posted": "2026-12-23",
-   "apply": "https://boards.greenhouse.io/capitaltg/jobs/5336078007?gh_jid=5336078007",
+   "posted": "2026-12-24",
+   "apply": "https://job-boards.greenhouse.io/neweratech/jobs/8974855002",
    "source": "Greenhouse"
   },
   {
-   "id": "ab-c39c4b08-4291-4124-81d0-60ff252adde0",
-   "title": "Research Staff, Voice AI Foundations",
-   "company": "Deepgram",
-   "location": "USA - Remote",
-   "salary": "$149K \u2013 $338K \u2022 Offers Equity \u2022 Offers Equity \u2022 Multiple Ran",
-   "skills": [
-    "AI"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/Deepgram/c39c4b08-4291-4124-81d0-60ff252adde0/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-6298663004",
-   "title": "Security Analyst I | Security Operations",
-   "company": "ExtraHop",
-   "location": "United States | Remote ",
-   "salary": "$70k\u2013$85k",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6298663004",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-a46b7f84-bea4-49ee-a8e8-d18a45ddb5a7",
-   "title": "Regional Security Operations Lead",
-   "company": "Fluidstack",
-   "location": "U.S. Remote",
-   "salary": "$221K \u2013 $310K \u2022 Offers Equity",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/fluidstack/a46b7f84-bea4-49ee-a8e8-d18a45ddb5a7/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-86962a86-329d-46d1-a036-10db057a8889",
-   "title": "Technical Program Manager, Warehousing & Logistics",
-   "company": "Fluidstack",
-   "location": "U.S. Remote",
-   "salary": "$160K \u2013 $180K",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/fluidstack/86962a86-329d-46d1-a036-10db057a8889/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-5519723008",
-   "title": "Outside Plant Engineering Project Manager",
-   "company": "Olsson",
-   "location": "Dallas, TX; Denver, CO; Des Moines, IA; Fort Worth, TX; Lincoln, NE; Little Rock, AR; North Carolina - Remote; North Kansas City, MO; Oklahoma City, OK; Omaha, NE; Overland Park, KS; Phoenix, AZ; St. Louis, MO; Tulsa, OK",
-   "salary": "$97k\u2013$140k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/olsson/jobs/5519723008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4766957005",
-   "title": "Software Engineer, Infrastructure & Tooling",
-   "company": "Tailscale",
-   "location": "Remote (United States)",
-   "salary": "$163k\u2013$204k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/tailscale/jobs/4766957005",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-41be24d3-8bc3-4eb1-b7fb-556249fcf28c",
-   "title": "Senior Field Engineer - Federal",
-   "company": "Teleport",
-   "location": "United States (Remote)",
-   "salary": "$211K \u2013 $235K \u2022 Offers Equity",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/goteleport/41be24d3-8bc3-4eb1-b7fb-556249fcf28c/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "lv-b449eb0f-16c4-438e-9b62-e955588ad13f",
-   "title": "Senior Security Engineer",
-   "company": "ThinkAHEAD",
-   "location": "United States",
-   "salary": "$135k\u2013$165k",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.lever.co/thinkahead/b449eb0f-16c4-438e-9b62-e955588ad13f/apply",
-   "source": "Lever"
-  },
-  {
-   "id": "gh-5442416008",
-   "title": "Senior Backend Engineer",
-   "company": "Nourish",
-   "location": "San Francisco, CA / Remote",
-   "salary": null,
-   "skills": [
-    "Backend"
-   ],
-   "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5442416008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5442374008",
-   "title": "Senior Full Stack Engineer",
-   "company": "Nourish",
-   "location": "San Francisco, CA / Remote",
-   "salary": null,
-   "skills": [
-    "Full Stack"
-   ],
-   "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5442374008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4518766009",
-   "title": "Embedded Software Engineer \u2013 Launch Systems",
-   "company": "Voyager Technologies",
-   "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote",
-   "salary": "$101k\u2013$202k",
-   "skills": [],
-   "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518766009",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8205139",
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "Remote - DC",
-   "salary": "$165k\u2013$295k",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-16",
-   "apply": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8209275003",
+   "id": "gh-8204549003",
    "title": "Technical Success Manager, Threat Services",
    "company": "SentinelOne",
    "location": "United States - Remote",
    "salary": "$132k\u2013$182k",
    "skills": [],
    "posted": "2026-12-16",
-   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8209275003",
+   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8204549003",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-4757134005",
-   "title": "Manager, Support Engineering",
-   "company": "Tailscale",
-   "location": "Remote (New York, New York, United States)",
-   "salary": "$135k\u2013$224k",
+   "id": "gh-6948361",
+   "title": "Senior Solutions Engineer, Okta",
+   "company": "Okta",
+   "location": "US Remote East Coast",
+   "salary": "$204k\u2013$280k",
    "skills": [],
-   "posted": "2026-12-16",
-   "apply": "https://job-boards.greenhouse.io/tailscale/jobs/4757134005",
+   "posted": "2026-12-15",
+   "apply": "https://www.okta.com/company/careers/job-listing/?gh_jid=6948361",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8961303002",
+   "title": "Senior Technical Support Engineer",
+   "company": "Ping Identity",
+   "location": "USA - Remote ",
+   "salary": "$80k\u2013$100k",
+   "skills": [],
+   "posted": "2026-12-10",
+   "apply": "https://job-boards.greenhouse.io/pingidentity/jobs/8961303002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-5043735101",
+   "title": "Solution Engineer",
+   "company": "NICE",
+   "location": "USA - Remote",
+   "salary": "$110k\u2013$140k",
+   "skills": [],
+   "posted": "2026-12-03",
+   "apply": "https://boards.eu.greenhouse.io/nice/jobs/5043735101?gh_jid=5043735101",
    "source": "Greenhouse"
   }
  ]
