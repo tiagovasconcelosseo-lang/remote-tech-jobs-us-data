@@ -1,533 +1,222 @@
 {
- "generated_at": "2026-12-23T20:44:51.261609+00:00",
+ "generated_at": "2026-12-24T00:57:17.083988+00:00",
  "new": [
   {
-   "id": "gh-4567363009",
-   "title": "Technical Sourcer \u2013 Trust, Safety & Intelligence",
-   "company": "10a Labs",
-   "location": "Remote",
+   "id": "ab-bc596750-1822-40d6-98d1-8c4ed926027c",
+   "title": "Senior Product Manager",
+   "company": "1Password",
+   "location": "Remote (United States | Canada)",
    "salary": null,
-   "skills": [],
+   "skills": [
+    "Product"
+   ],
    "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/10alabs/jobs/4567363009",
-   "source": "Greenhouse"
+   "apply": "https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c/application",
+   "source": "Ashby"
   },
   {
-   "id": "ab-2e684096-0742-450a-9c9e-2b58c498532b",
-   "title": "Full Stack Engineer",
+   "id": "ab-892b7820-24a9-4d83-baee-c19e99f75ffe",
+   "title": "Dynatrace Administration & Solution Architecture",
    "company": "Allwyn",
    "location": "Allwyn US- Remote",
    "salary": null,
-   "skills": [
-    "Full Stack"
-   ],
+   "skills": [],
    "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/allwyn-corp/2e684096-0742-450a-9c9e-2b58c498532b/application",
+   "apply": "https://jobs.ashbyhq.com/allwyn-corp/892b7820-24a9-4d83-baee-c19e99f75ffe/application",
    "source": "Ashby"
   },
   {
-   "id": "gh-8509698",
-   "title": "Cyber Defense Engineer",
-   "company": "BeyondTrust",
-   "location": "Remote United States | Remote Canada",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/beyondtrust/jobs/8509698",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-682d19f3-8f62-4075-8310-3ee5e4b3856d",
-   "title": "Senior Solutions Engineer",
-   "company": "Clera",
-   "location": "Chicago",
-   "salary": "$140K \u2013 $180K",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/Clera/682d19f3-8f62-4075-8310-3ee5e4b3856d/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-addad63c-e1ef-46ec-893e-d72073c377d8",
-   "title": "Founding Harness Engineer",
-   "company": "Clera",
-   "location": "remote",
-   "salary": "$60K",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/Clera/addad63c-e1ef-46ec-893e-d72073c377d8/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-8413080",
-   "title": "Staff Data Scientist",
-   "company": "Code for America",
-   "location": "Remote (in the U.S.)",
-   "salary": "$128k\u2013$157k",
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/codeforamerica/jobs/8413080",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-c3fe6861-88d6-4d2e-b313-535a8e3158e0",
-   "title": "Staff Product Security Engineer",
-   "company": "Delinea",
-   "location": "U.S. Remote",
-   "salary": "$161,760 \u2013 $202,200 \u2022 Offers Equity \u2022 Offers Bonus",
-   "skills": [
-    "Security",
-    "Product"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/delinea/c3fe6861-88d6-4d2e-b313-535a8e3158e0/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-5328532007",
-   "title": "Cloud Engineer",
-   "company": "Diverge Health",
-   "location": "Remote",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "http://divergehealth.org/jobs/5328532007?gh_jid=5328532007",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8998998002",
-   "title": "Engineering & Product Enablement Partner",
-   "company": "GitLab",
-   "location": "Remote",
-   "salary": "$139k\u2013$235k",
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/gitlab/jobs/8998998002",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-3e71f549-4318-48ff-9be6-57ffc5f3aece",
-   "title": "Staff Product Designer, Design Systems",
-   "company": "Headway",
-   "location": "Remote",
-   "salary": "$212K \u2013 $265K \u2022 Offers Equity",
-   "skills": [
-    "Product",
-    "Design"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/headway/3e71f549-4318-48ff-9be6-57ffc5f3aece/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-cac935f2-d86c-4d9b-ac62-e16e127dd2fe",
-   "title": "Staff Product Designer, Care Partnerships",
-   "company": "Headway",
-   "location": "Remote",
-   "salary": "$212K \u2013 $265K \u2022 Offers Equity",
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/headway/cac935f2-d86c-4d9b-ac62-e16e127dd2fe/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-946817b1-b706-4a02-9ead-973435789d70",
-   "title": "Senior Product Designer, Patient Growth",
-   "company": "Headway",
-   "location": "Remote",
-   "salary": "$180K \u2013 $225K \u2022 Offers Equity",
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/headway/946817b1-b706-4a02-9ead-973435789d70/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-5519287008",
-   "title": "Data Platform & Integration Engineer (Contract)",
-   "company": "Impiricus",
-   "location": "Remote, USA",
-   "salary": null,
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/impiricus/jobs/5519287008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8487516",
-   "title": "Senior Product Manager - Persistent Agents, Platform",
-   "company": "Instacart",
-   "location": "United States - Remote",
-   "salary": "$221k\u2013$233k",
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://instacart.careers/job/?gh_jid=8487516",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-6304524004",
-   "title": "Staff Site Reliability Engineer",
-   "company": "IonQ",
-   "location": "Remote, US",
-   "salary": "$152k\u2013$190k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://ionq.com/job?gh_jid=6304524004",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5519232008",
-   "title": "Associate Director, Clinical Data Management",
-   "company": "Kailera Therapeutics",
-   "location": "US-Remote",
-   "salary": "$161k\u2013$197k",
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/kailera/jobs/5519232008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-6237956004",
-   "title": "Senior Structural FEA Engineer",
-   "company": "Kairos Power",
-   "location": "Alameda, CA or Remote",
-   "salary": "$140k\u2013$165k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/kairospower/jobs/6237956004",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4413159009",
-   "title": "Engineering Manager",
-   "company": "Nametag",
-   "location": "Remote",
-   "salary": "$200k\u2013$260k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/nametag/jobs/4413159009",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8511390",
-   "title": "Senior Solutions Engineer, Okta",
-   "company": "Okta",
-   "location": "San Francisco, CA, United States; US Remote West Coast",
-   "salary": "$204k\u2013$306k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-2265b982-8352-45df-a871-51d967b17f80",
-   "title": "Senior Security Engineer",
-   "company": "Pivotal Health",
-   "location": "Remote - US",
-   "salary": "$180K \u2013 $220K \u2022 Offers Equity",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/pivotal-health/2265b982-8352-45df-a871-51d967b17f80/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-8017779003",
-   "title": "Staff Solutions Engineer, MSSP Ecosystem Partner",
-   "company": "SentinelOne",
-   "location": "United States - Remote",
-   "salary": "$220k\u2013$303k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8017779003",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4754055005",
-   "title": "Product Manager, Aperture",
-   "company": "Tailscale",
-   "location": "Remote (United States)",
-   "salary": "$156k\u2013$221k",
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/tailscale/jobs/4754055005",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-100efb93-0b3e-43fb-991a-3ebe8374b443",
-   "title": "Senior IT Systems Engineer, AI & Automation",
-   "company": "The Voleon Group",
-   "location": "Remote, United States",
-   "salary": "$185K \u2013 $235K \u2022 Offers Bonus",
+   "id": "gh-4738075006",
+   "title": "AI Engineer, Customer Experience",
+   "company": "Boulevard",
+   "location": "Remote - USA",
+   "salary": "$140k\u2013$175k",
    "skills": [
     "AI"
    ],
    "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/voleon/100efb93-0b3e-43fb-991a-3ebe8374b443/application",
-   "source": "Ashby"
+   "apply": "https://job-boards.greenhouse.io/boulevard/jobs/4738075006",
+   "source": "Greenhouse"
   },
   {
-   "id": "ab-ff25acbc-1627-499c-a465-2997aa6448ff",
-   "title": "Agentic Training Engineer",
-   "company": "Tilt Finance",
-   "location": "Remote - US",
+   "id": "gh-5336078007",
+   "title": "Data Engineering Technical Lead",
+   "company": "Capital Technology Group",
+   "location": "Remote",
    "salary": null,
-   "skills": [],
+   "skills": [
+    "Data"
+   ],
    "posted": "2026-12-23",
-   "apply": "https://jobs.ashbyhq.com/tilthq/ff25acbc-1627-499c-a465-2997aa6448ff/application",
+   "apply": "https://boards.greenhouse.io/capitaltg/jobs/5336078007?gh_jid=5336078007",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "ab-c39c4b08-4291-4124-81d0-60ff252adde0",
+   "title": "Research Staff, Voice AI Foundations",
+   "company": "Deepgram",
+   "location": "USA - Remote",
+   "salary": "$149K \u2013 $338K \u2022 Offers Equity \u2022 Offers Equity \u2022 Multiple Ran",
+   "skills": [
+    "AI"
+   ],
+   "posted": "2026-12-23",
+   "apply": "https://jobs.ashbyhq.com/Deepgram/c39c4b08-4291-4124-81d0-60ff252adde0/application",
    "source": "Ashby"
   },
   {
-   "id": "gh-8162174",
-   "title": "Senior Software Engineer, Consumer",
-   "company": "Toast",
-   "location": "Remote, US",
-   "salary": "$159k\u2013$254k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://careers.toasttab.com/jobs?gh_jid=8162174",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4540850009",
-   "title": "Hydrographic Data Processing Specialist",
-   "company": "Woolpert",
-   "location": "Port Orchard, WA; Remote - United States",
-   "salary": "$65k\u2013$82k",
+   "id": "gh-6298663004",
+   "title": "Security Analyst I | Security Operations",
+   "company": "ExtraHop",
+   "location": "United States | Remote ",
+   "salary": "$70k\u2013$85k",
    "skills": [
-    "Data"
+    "Security"
    ],
    "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/woolpert/jobs/4540850009",
+   "apply": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6298663004",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-4272407009",
-   "title": "Talent Acquisition Specialist (Civil Infrastructure)",
-   "company": "Woolpert",
-   "location": "Remote - United States",
-   "salary": "$101k\u2013$126k",
+   "id": "ab-a46b7f84-bea4-49ee-a8e8-d18a45ddb5a7",
+   "title": "Regional Security Operations Lead",
+   "company": "Fluidstack",
+   "location": "U.S. Remote",
+   "salary": "$221K \u2013 $310K \u2022 Offers Equity",
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-23",
+   "apply": "https://jobs.ashbyhq.com/fluidstack/a46b7f84-bea4-49ee-a8e8-d18a45ddb5a7/application",
+   "source": "Ashby"
+  },
+  {
+   "id": "ab-86962a86-329d-46d1-a036-10db057a8889",
+   "title": "Technical Program Manager, Warehousing & Logistics",
+   "company": "Fluidstack",
+   "location": "U.S. Remote",
+   "salary": "$160K \u2013 $180K",
    "skills": [],
    "posted": "2026-12-23",
-   "apply": "https://job-boards.greenhouse.io/woolpert/jobs/4272407009",
-   "source": "Greenhouse"
+   "apply": "https://jobs.ashbyhq.com/fluidstack/86962a86-329d-46d1-a036-10db057a8889/application",
+   "source": "Ashby"
   },
   {
-   "id": "gh-8214601003",
-   "title": "Manager, Technical Enablement",
-   "company": "Fivetran",
-   "location": "Remote, Colorado, United States, AMER",
-   "salary": "$150k\u2013$188k",
+   "id": "gh-5519723008",
+   "title": "Outside Plant Engineering Project Manager",
+   "company": "Olsson",
+   "location": "Dallas, TX; Denver, CO; Des Moines, IA; Fort Worth, TX; Lincoln, NE; Little Rock, AR; North Carolina - Remote; North Kansas City, MO; Oklahoma City, OK; Omaha, NE; Overland Park, KS; Phoenix, AZ; St. Louis, MO; Tulsa, OK",
+   "salary": "$97k\u2013$140k",
    "skills": [],
-   "posted": "2026-12-22",
-   "apply": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
+   "posted": "2026-12-23",
+   "apply": "https://job-boards.greenhouse.io/olsson/jobs/5519723008",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-5978158004",
-   "title": "Lead Data Engineer",
-   "company": "Zeta Global",
-   "location": "Remote - United States",
-   "salary": "$180k\u2013$200k",
+   "id": "gh-4766957005",
+   "title": "Software Engineer, Infrastructure & Tooling",
+   "company": "Tailscale",
+   "location": "Remote (United States)",
+   "salary": "$163k\u2013$204k",
+   "skills": [],
+   "posted": "2026-12-23",
+   "apply": "https://job-boards.greenhouse.io/tailscale/jobs/4766957005",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "ab-41be24d3-8bc3-4eb1-b7fb-556249fcf28c",
+   "title": "Senior Field Engineer - Federal",
+   "company": "Teleport",
+   "location": "United States (Remote)",
+   "salary": "$211K \u2013 $235K \u2022 Offers Equity",
+   "skills": [],
+   "posted": "2026-12-23",
+   "apply": "https://jobs.ashbyhq.com/goteleport/41be24d3-8bc3-4eb1-b7fb-556249fcf28c/application",
+   "source": "Ashby"
+  },
+  {
+   "id": "lv-b449eb0f-16c4-438e-9b62-e955588ad13f",
+   "title": "Senior Security Engineer",
+   "company": "ThinkAHEAD",
+   "location": "United States",
+   "salary": "$135k\u2013$165k",
    "skills": [
-    "Data"
+    "Security"
    ],
-   "posted": "2026-12-22",
-   "apply": "https://job-boards.greenhouse.io/zetaglobal/jobs/5978158004",
+   "posted": "2026-12-23",
+   "apply": "https://jobs.lever.co/thinkahead/b449eb0f-16c4-438e-9b62-e955588ad13f/apply",
+   "source": "Lever"
+  },
+  {
+   "id": "gh-5442416008",
+   "title": "Senior Backend Engineer",
+   "company": "Nourish",
+   "location": "San Francisco, CA / Remote",
+   "salary": null,
+   "skills": [
+    "Backend"
+   ],
+   "posted": "2026-12-18",
+   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5442416008",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-5011452008",
+   "id": "gh-5442374008",
    "title": "Senior Full Stack Engineer",
    "company": "Nourish",
-   "location": "New York, NY / Remote",
+   "location": "San Francisco, CA / Remote",
    "salary": null,
    "skills": [
     "Full Stack"
    ],
    "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5011452008",
+   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5442374008",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8240355",
-   "title": "Staff Machine Learning Engineer",
-   "company": "Pinterest",
-   "location": "San Francisco, CA, US; Remote, US",
-   "salary": "$189k\u2013$389k",
-   "skills": [
-    "Machine Learning"
-   ],
+   "id": "gh-4518766009",
+   "title": "Embedded Software Engineer \u2013 Launch Systems",
+   "company": "Voyager Technologies",
+   "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote",
+   "salary": "$101k\u2013$202k",
+   "skills": [],
    "posted": "2026-12-18",
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
+   "apply": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518766009",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-7852183",
+   "id": "gh-8205139",
    "title": "Staff Application Security Engineer",
    "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - FL; Remote - PA",
+   "location": "Remote - DC",
    "salary": "$165k\u2013$295k",
    "skills": [
     "Security"
    ],
    "posted": "2026-12-16",
-   "apply": "https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183",
+   "apply": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8204549003",
+   "id": "gh-8209275003",
    "title": "Technical Success Manager, Threat Services",
    "company": "SentinelOne",
    "location": "United States - Remote",
    "salary": "$132k\u2013$182k",
    "skills": [],
    "posted": "2026-12-16",
-   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8204549003",
+   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8209275003",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-4757135005",
+   "id": "gh-4757134005",
    "title": "Manager, Support Engineering",
    "company": "Tailscale",
-   "location": "Remote (United States)",
+   "location": "Remote (New York, New York, United States)",
    "salary": "$135k\u2013$224k",
    "skills": [],
    "posted": "2026-12-16",
-   "apply": "https://job-boards.greenhouse.io/tailscale/jobs/4757135005",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8473186",
-   "title": "VP, Engineering",
-   "company": "Mozilla",
-   "location": "Remote",
-   "salary": "$265k\u2013$300k",
-   "skills": [],
-   "posted": "2026-12-15",
-   "apply": "https://job-boards.greenhouse.io/mozilla/jobs/8473186",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-7917880",
-   "title": "Technical Solutions Engineer",
-   "company": "Stripe",
-   "location": "Remote - US",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-15",
-   "apply": "https://stripe.com/jobs/search?gh_jid=7917880",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8275598",
-   "title": "Senior Software Engineer, DevOps",
-   "company": "Tanium",
-   "location": "Remote, US",
-   "salary": "$180k\u2013$270k",
-   "skills": [
-    "DevOps"
-   ],
-   "posted": "2026-12-11",
-   "apply": "https://job-boards.greenhouse.io/tanium/jobs/8275598",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8155412",
-   "title": "Sr. Solutions Architect",
-   "company": "phData",
-   "location": "US - Remote",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-09",
-   "apply": "https://www.phdata.io/jobs?gh_jid=8155412",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-7782262003",
-   "title": "Senior Engineer",
-   "company": "Motional",
-   "location": "Boston, Massachusetts, United States; Remote U.S.",
-   "salary": "$190k\u2013$244k",
-   "skills": [],
-   "posted": "2026-12-03",
-   "apply": "https://motional.com/open-positions/?gh_jid=7782262003#/7782262003",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8961305002",
-   "title": "Senior Technical Support Engineer",
-   "company": "Ping Identity",
-   "location": "USA - Remote ",
-   "salary": "$80k\u2013$100k",
-   "skills": [],
-   "posted": "2026-12-03",
-   "apply": "https://job-boards.greenhouse.io/pingidentity/jobs/8961305002",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8969654002",
-   "title": "Metro Field Engineer",
-   "company": "ChargePoint",
-   "location": "US-CA-Remote",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-02",
-   "apply": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8969654002",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-7960413",
-   "title": "Specialist Seller, Enterprise Core (AI Products)",
-   "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX",
-   "salary": "$222k\u2013$278k",
-   "skills": [
-    "AI"
-   ],
-   "posted": "2026-12-02",
-   "apply": "https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-6261786004",
-   "title": "Senior Software Engineer (Python / AI Insurance SaaS)",
-   "company": "EvolutionIQ",
-   "location": "New York, NY or Remote",
-   "salary": null,
-   "skills": [
-    "Python",
-    "AI"
-   ],
-   "posted": "2026-11-13",
-   "apply": "https://job-boards.greenhouse.io/evolutioniq/jobs/6261786004",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-4488424009",
-   "title": "Resident Engineer",
-   "company": "Vailexa",
-   "location": "Remote (Plano, Texas, United States)",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-11-10",
-   "apply": "https://job-boards.greenhouse.io/vailexa/jobs/4488424009",
+   "apply": "https://job-boards.greenhouse.io/tailscale/jobs/4757134005",
    "source": "Greenhouse"
   }
  ]
