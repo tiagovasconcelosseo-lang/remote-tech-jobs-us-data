@@ -1,109 +1,15 @@
 {
- "generated_at": "2026-12-25T00:52:59.845385+00:00",
+ "generated_at": "2026-12-25T07:34:44.917655+00:00",
  "new": [
   {
-   "id": "gh-4568787009",
-   "title": "Apparel Technical Designer - Denim",
-   "company": "Comfrt",
-   "location": "Remote",
-   "salary": "$90k\u2013$130k",
+   "id": "gh-7377101",
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "location": "Seattle, WA, Remote-US",
+   "salary": null,
    "skills": [],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/comfrt/jobs/4568787009",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520176008",
-   "title": "Principal ASIC Package Design Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$200k\u2013$280k",
-   "skills": [
-    "Design"
-   ],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520176008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520178008",
-   "title": "Principal ASIC Physical Design Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$190k\u2013$280k",
-   "skills": [
-    "Design"
-   ],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520178008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520180008",
-   "title": "Principal ASIC Synthesis and Timing Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$190k\u2013$280k",
-   "skills": [],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520180008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520181008",
-   "title": "Senior ASIC Package Design Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$180k\u2013$260k",
-   "skills": [
-    "Design"
-   ],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520181008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520179008",
-   "title": "Senior FPGA Prototyping Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$120k\u2013$225k",
-   "skills": [],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520179008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520182008",
-   "title": "Senior Post-Silicon Validation Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$170k\u2013$250k",
-   "skills": [],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520182008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520183008",
-   "title": "Senior RF/mmWave Post-Silicon Validation Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$170k\u2013$250k",
-   "skills": [],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520183008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5520184008",
-   "title": "Senior Serdes Characterization & Post-Silicon Validation Engineer",
-   "company": "K2 Space",
-   "location": "United States - Remote",
-   "salary": "$170k\u2013$250k",
-   "skills": [],
-   "posted": "2026-12-24",
-   "apply": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520184008",
+   "posted": "2026-12-21",
+   "apply": "https://stripe.com/jobs/search?gh_jid=7377101",
    "source": "Greenhouse"
   }
  ]
