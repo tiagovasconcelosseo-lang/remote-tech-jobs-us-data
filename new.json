@@ -1,74 +1,17 @@
 {
- "generated_at": "2026-12-27T20:11:02.672966+00:00",
+ "generated_at": "2026-12-27T23:59:23.308089+00:00",
  "new": [
   {
-   "id": "ab-3ee84c60-214c-4aad-bdb5-5e1296552dad",
-   "title": "CTO / Technical Lead",
-   "company": "Clera",
-   "location": "Austin",
-   "salary": "$80K \u2013 $130K",
-   "skills": [],
-   "posted": "2026-12-27",
-   "apply": "https://jobs.ashbyhq.com/Clera/3ee84c60-214c-4aad-bdb5-5e1296552dad/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-318ace4c-f2b3-4cd1-b75b-ac42e645405c",
-   "title": "Senior Agent Engineer",
-   "company": "Clera",
-   "location": "Palo Alto",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-27",
-   "apply": "https://jobs.ashbyhq.com/Clera/318ace4c-f2b3-4cd1-b75b-ac42e645405c/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-30240d3a-6466-44c3-a74f-520117ff2b27",
-   "title": "Member of Technical Staff",
-   "company": "Clera",
-   "location": "New York",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-27",
-   "apply": "https://jobs.ashbyhq.com/Clera/30240d3a-6466-44c3-a74f-520117ff2b27/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-9a9c41aa-e532-4eed-9eff-31c21ff7d862",
-   "title": "AI Forward Deployed Strategist",
-   "company": "Clera",
-   "location": "New York",
-   "salary": "$160K \u2013 $220K",
+   "id": "gh-7982331",
+   "title": "Specialist Seller, Enterprise Core (AI Products)",
+   "company": "Samsara",
+   "location": "Remote - NY",
+   "salary": "$222k\u2013$278k",
    "skills": [
     "AI"
    ],
-   "posted": "2026-12-27",
-   "apply": "https://jobs.ashbyhq.com/Clera/9a9c41aa-e532-4eed-9eff-31c21ff7d862/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-bce68475-1f05-4e12-93b9-913bc16fc74d",
-   "title": "Senior Cloud Platform Engineer - Control Plane",
-   "company": "ClickHouse",
-   "location": "United States",
-   "salary": "$150K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges",
-   "skills": [],
-   "posted": "2026-12-27",
-   "apply": "https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-7852183",
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - FL; Remote - PA",
-   "salary": "$165k\u2013$295k",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-16",
-   "apply": "https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183",
+   "posted": "2026-12-02",
+   "apply": "https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331",
    "source": "Greenhouse"
   }
  ]
