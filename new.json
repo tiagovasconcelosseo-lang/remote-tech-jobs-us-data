@@ -1,146 +1,197 @@
 {
- "generated_at": "2026-12-28T06:03:48.343219+00:00",
+ "generated_at": "2026-12-28T16:50:07.551718+00:00",
  "new": [
   {
-   "id": "gh-6290645004",
-   "title": "Lead Data Engineer",
-   "company": "Zeta Global",
-   "location": "Remote - United States",
-   "salary": "$190k\u2013$210k",
+   "id": "gh-8992802002",
+   "title": "GTM AI Engineer",
+   "company": "Motive",
+   "location": "United States - Remote",
+   "salary": "$129k\u2013$161k",
    "skills": [
-    "Data"
+    "AI"
    ],
-   "posted": "2026-12-22",
-   "apply": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004",
+   "posted": "2026-12-28",
+   "apply": "https://job-boards.greenhouse.io/gomotive/jobs/8992802002",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-5011454008",
+   "id": "gh-6239487004",
+   "title": "AI Analyst, Sr \u2013 AI Forward Deployed Engineer",
+   "company": "Pathward, N.A.",
+   "location": "Remote",
+   "salary": "$86k\u2013$145k",
+   "skills": [
+    "AI"
+   ],
+   "posted": "2026-12-28",
+   "apply": "https://job-boards.greenhouse.io/pathward/jobs/6239487004",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-5442416008",
    "title": "Senior Backend Engineer",
    "company": "Nourish",
-   "location": "New York, NY / Remote",
+   "location": "San Francisco, CA / Remote",
    "salary": null,
    "skills": [
     "Backend"
    ],
    "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5011454008",
+   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5442416008",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-5011452008",
-   "title": "Senior Full Stack Engineer",
-   "company": "Nourish",
-   "location": "New York, NY / Remote",
-   "salary": null,
-   "skills": [
-    "Full Stack"
-   ],
-   "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/usenourish/jobs/5011452008",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8240355",
+   "id": "gh-8015543",
    "title": "Staff Machine Learning Engineer",
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Remote, US",
-   "salary": "$189k\u2013$389k",
+   "salary": "$227k\u2013$469k",
    "skills": [
     "Machine Learning"
    ],
    "posted": "2026-12-18",
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
+   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-4518781009",
+   "id": "gh-4518766009",
    "title": "Embedded Software Engineer \u2013 Launch Systems",
    "company": "Voyager Technologies",
    "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote",
    "salary": "$101k\u2013$202k",
    "skills": [],
    "posted": "2026-12-18",
-   "apply": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009",
+   "apply": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518766009",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8487415",
+   "id": "gh-8205139",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "Remote - DC",
+   "salary": "$165k\u2013$295k",
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-16",
+   "apply": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8209275003",
+   "title": "Technical Success Manager, Threat Services",
+   "company": "SentinelOne",
+   "location": "United States - Remote",
+   "salary": "$132k\u2013$182k",
+   "skills": [],
+   "posted": "2026-12-16",
+   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8209275003",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8473186",
    "title": "VP, Engineering",
    "company": "Mozilla",
-   "location": "Remote US",
+   "location": "Remote",
    "salary": "$265k\u2013$300k",
    "skills": [],
    "posted": "2026-12-15",
-   "apply": "https://job-boards.greenhouse.io/mozilla/jobs/8487415",
+   "apply": "https://job-boards.greenhouse.io/mozilla/jobs/8473186",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8961303002",
-   "title": "Senior Technical Support Engineer",
-   "company": "Ping Identity",
-   "location": "USA - Remote ",
-   "salary": "$80k\u2013$100k",
-   "skills": [],
-   "posted": "2026-12-10",
-   "apply": "https://job-boards.greenhouse.io/pingidentity/jobs/8961303002",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8083533",
-   "title": "Sr. Solutions Architect",
-   "company": "phData",
-   "location": "US - Remote",
+   "id": "gh-7917880",
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "location": "Remote - US",
    "salary": null,
    "skills": [],
-   "posted": "2026-12-09",
-   "apply": "https://www.phdata.io/jobs?gh_jid=8083533",
+   "posted": "2026-12-15",
+   "apply": "https://stripe.com/jobs/search?gh_jid=7917880",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8970008002",
-   "title": "Metro Field Engineer",
-   "company": "ChargePoint",
-   "location": "US-CA-Remote",
+   "id": "gh-4233440009",
+   "title": "Senior Product Manager",
+   "company": "Machinify",
+   "location": "Remote - US",
    "salary": null,
-   "skills": [],
-   "posted": "2026-12-07",
-   "apply": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002",
+   "skills": [
+    "Product"
+   ],
+   "posted": "2026-12-13",
+   "apply": "https://job-boards.greenhouse.io/machinifyinc/jobs/4233440009",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-5043735101",
+   "id": "gh-5072754101",
    "title": "Solution Engineer",
    "company": "NICE",
    "location": "USA - Remote",
    "salary": "$110k\u2013$140k",
    "skills": [],
-   "posted": "2026-12-03",
-   "apply": "https://boards.eu.greenhouse.io/nice/jobs/5043735101?gh_jid=5043735101",
+   "posted": "2026-12-08",
+   "apply": "https://boards.eu.greenhouse.io/nice/jobs/5072754101?gh_jid=5072754101",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-7982336",
+   "id": "gh-8961305002",
+   "title": "Senior Technical Support Engineer",
+   "company": "Ping Identity",
+   "location": "USA - Remote ",
+   "salary": "$80k\u2013$100k",
+   "skills": [],
+   "posted": "2026-12-03",
+   "apply": "https://job-boards.greenhouse.io/pingidentity/jobs/8961305002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8969654002",
+   "title": "Metro Field Engineer",
+   "company": "ChargePoint",
+   "location": "US-CA-Remote",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-02",
+   "apply": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8969654002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7982331",
    "title": "Specialist Seller, Enterprise Core (AI Products)",
    "company": "Samsara",
-   "location": "Remote - DC",
+   "location": "Remote - NY",
    "salary": "$222k\u2013$278k",
    "skills": [
     "AI"
    ],
    "posted": "2026-12-02",
-   "apply": "https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336",
+   "apply": "https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-4488411009",
+   "id": "gh-6261786004",
+   "title": "Senior Software Engineer (Python / AI Insurance SaaS)",
+   "company": "EvolutionIQ",
+   "location": "New York, NY or Remote",
+   "salary": null,
+   "skills": [
+    "Python",
+    "AI"
+   ],
+   "posted": "2026-11-13",
+   "apply": "https://job-boards.greenhouse.io/evolutioniq/jobs/6261786004",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-4488424009",
    "title": "Resident Engineer",
    "company": "Vailexa",
-   "location": "Remote",
+   "location": "Remote (Plano, Texas, United States)",
    "salary": null,
    "skills": [],
    "posted": "2026-11-10",
-   "apply": "https://job-boards.greenhouse.io/vailexa/jobs/4488411009",
+   "apply": "https://job-boards.greenhouse.io/vailexa/jobs/4488424009",
    "source": "Greenhouse"
   }
  ]
