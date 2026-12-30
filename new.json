@@ -1,50 +1,125 @@
 {
- "generated_at": "2026-12-30T10:33:25.441387+00:00",
+ "generated_at": "2026-12-30T18:07:47.874089+00:00",
  "new": [
   {
-   "id": "gh-7982336",
+   "id": "gh-5461308008",
+   "title": "Federal Infrastructure Lead, DoD/DoW",
+   "company": "Armada",
+   "location": "United States (Remote)",
+   "salary": "$187k\u2013$234k",
+   "skills": [],
+   "posted": "2026-12-30",
+   "apply": "https://job-boards.greenhouse.io/armada/jobs/5461308008",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "ab-60a4bbd3-9777-4312-b17d-1a402254e492",
+   "title": "Applied AI Researcher",
+   "company": "Clera",
+   "location": "New York",
+   "salary": null,
+   "skills": [
+    "AI"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://jobs.ashbyhq.com/Clera/60a4bbd3-9777-4312-b17d-1a402254e492/application",
+   "source": "Ashby"
+  },
+  {
+   "id": "ab-17176038-68a7-458d-a5ed-17ed3b883060",
+   "title": "Software Engineer, Partner Integrations",
+   "company": "Horizon3",
+   "location": "Remote, US",
+   "salary": null,
+   "skills": [],
+   "posted": "2026-12-30",
+   "apply": "https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060/application",
+   "source": "Ashby"
+  },
+  {
+   "id": "gh-5090578101",
+   "title": "Talent Acquisition Specialist (Security)",
+   "company": "JustMarkets",
+   "location": "Remote",
+   "salary": null,
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5090578101",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8932349002",
+   "title": "Director, GTM Operations & Architecture",
+   "company": "Maven Clinic",
+   "location": "New York, NY; Remote, US (Hub cities)",
+   "salary": "$204k\u2013$230k",
+   "skills": [],
+   "posted": "2026-12-30",
+   "apply": "https://job-boards.greenhouse.io/mavenclinic/jobs/8932349002",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-4377888009",
+   "title": "Senior Product Manager, Growth",
+   "company": "Ondo Finance",
+   "location": "Remote (US)",
+   "salary": null,
+   "skills": [
+    "Product"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://job-boards.greenhouse.io/ondofinance/jobs/4377888009",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-5079465101",
+   "title": "Machine Learning Product Manager-Steering (f/m/x) - remote",
+   "company": "refurbed",
+   "location": "Remote",
+   "salary": null,
+   "skills": [
+    "Machine Learning",
+    "Product"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://www.refurbed.de/jobs/?gh_jid=5079465101",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7960413",
    "title": "Specialist Seller, Enterprise Core (AI Products)",
    "company": "Samsara",
-   "location": "Remote - DC",
+   "location": "Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX",
    "salary": "$222k\u2013$278k",
    "skills": [
     "AI"
    ],
    "posted": "2026-12-29",
-   "apply": "https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336",
+   "apply": "https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8162174",
-   "title": "Senior Software Engineer, Consumer",
-   "company": "Toast",
-   "location": "Remote, US",
-   "salary": "$159k\u2013$254k",
+   "id": "gh-8487415",
+   "title": "VP, Engineering",
+   "company": "Mozilla",
+   "location": "Remote US",
+   "salary": "$265k\u2013$300k",
    "skills": [],
-   "posted": "2026-12-29",
-   "apply": "https://careers.toasttab.com/jobs?gh_jid=8162174",
+   "posted": "2026-12-15",
+   "apply": "https://job-boards.greenhouse.io/mozilla/jobs/8487415",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8204549003",
-   "title": "Technical Success Manager, Threat Services",
-   "company": "SentinelOne",
-   "location": "United States - Remote",
-   "salary": "$132k\u2013$182k",
+   "id": "gh-8155412",
+   "title": "Sr. Solutions Architect",
+   "company": "phData",
+   "location": "US - Remote",
+   "salary": null,
    "skills": [],
-   "posted": "2026-12-16",
-   "apply": "https://www.sentinelone.com/jobs/?gh_jid=8204549003",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-5072754101",
-   "title": "Solution Engineer",
-   "company": "NICE",
-   "location": "USA - Remote",
-   "salary": "$110k\u2013$140k",
-   "skills": [],
-   "posted": "2026-12-08",
-   "apply": "https://boards.eu.greenhouse.io/nice/jobs/5072754101?gh_jid=5072754101",
+   "posted": "2026-12-09",
+   "apply": "https://www.phdata.io/jobs?gh_jid=8155412",
    "source": "Greenhouse"
   }
  ]
