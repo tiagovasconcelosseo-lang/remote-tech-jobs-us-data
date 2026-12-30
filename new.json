@@ -1,125 +1,109 @@
 {
- "generated_at": "2026-12-30T18:07:47.874089+00:00",
+ "generated_at": "2026-12-30T23:41:41.556662+00:00",
  "new": [
   {
-   "id": "gh-5461308008",
-   "title": "Federal Infrastructure Lead, DoD/DoW",
-   "company": "Armada",
-   "location": "United States (Remote)",
-   "salary": "$187k\u2013$234k",
+   "id": "gh-8509745",
+   "title": "Sr Solutions Architect",
+   "company": "BeyondTrust",
+   "location": "Remote United States",
+   "salary": null,
    "skills": [],
    "posted": "2026-12-30",
-   "apply": "https://job-boards.greenhouse.io/armada/jobs/5461308008",
+   "apply": "https://job-boards.greenhouse.io/beyondtrust/jobs/8509745",
    "source": "Greenhouse"
   },
   {
-   "id": "ab-60a4bbd3-9777-4312-b17d-1a402254e492",
-   "title": "Applied AI Researcher",
-   "company": "Clera",
-   "location": "New York",
-   "salary": null,
-   "skills": [
-    "AI"
-   ],
-   "posted": "2026-12-30",
-   "apply": "https://jobs.ashbyhq.com/Clera/60a4bbd3-9777-4312-b17d-1a402254e492/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-17176038-68a7-458d-a5ed-17ed3b883060",
-   "title": "Software Engineer, Partner Integrations",
-   "company": "Horizon3",
-   "location": "Remote, US",
-   "salary": null,
+   "id": "gh-6188228004",
+   "title": "Senior Infrastructure Engineer",
+   "company": "Fingerprint",
+   "location": "Remote",
+   "salary": "$152k\u2013$205k",
    "skills": [],
    "posted": "2026-12-30",
-   "apply": "https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060/application",
-   "source": "Ashby"
+   "apply": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188228004",
+   "source": "Greenhouse"
   },
   {
-   "id": "gh-5090578101",
-   "title": "Talent Acquisition Specialist (Security)",
-   "company": "JustMarkets",
+   "id": "gh-6191953004",
+   "title": "Senior Site Reliability Engineer",
+   "company": "Fingerprint",
+   "location": "Remote",
+   "salary": "$152k\u2013$205k",
+   "skills": [],
+   "posted": "2026-12-30",
+   "apply": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6191953004",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-6262815004",
+   "title": "1192 - Sr. BIM Software Developer",
+   "company": "GoFasti",
    "location": "Remote",
    "salary": null,
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-30",
-   "apply": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5090578101",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8932349002",
-   "title": "Director, GTM Operations & Architecture",
-   "company": "Maven Clinic",
-   "location": "New York, NY; Remote, US (Hub cities)",
-   "salary": "$204k\u2013$230k",
    "skills": [],
    "posted": "2026-12-30",
-   "apply": "https://job-boards.greenhouse.io/mavenclinic/jobs/8932349002",
+   "apply": "https://careers.gofasti.com/job-application/6262815004?gh_jid=6262815004",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-4377888009",
-   "title": "Senior Product Manager, Growth",
-   "company": "Ondo Finance",
-   "location": "Remote (US)",
-   "salary": null,
+   "id": "ab-3612e175-40d9-4b48-b024-07317a68f169",
+   "title": "Senior Product Manager, Core Product (5M to 50M users)",
+   "company": "Jerry.ai",
+   "location": "San Francisco Bay Area",
+   "salary": "$160K \u2013 $210K \u2022 Offers Equity",
    "skills": [
     "Product"
    ],
    "posted": "2026-12-30",
-   "apply": "https://job-boards.greenhouse.io/ondofinance/jobs/4377888009",
-   "source": "Greenhouse"
+   "apply": "https://jobs.ashbyhq.com/Jerry.ai/3612e175-40d9-4b48-b024-07317a68f169/application",
+   "source": "Ashby"
   },
   {
-   "id": "gh-5079465101",
-   "title": "Machine Learning Product Manager-Steering (f/m/x) - remote",
-   "company": "refurbed",
-   "location": "Remote",
-   "salary": null,
-   "skills": [
-    "Machine Learning",
-    "Product"
-   ],
+   "id": "ab-bf4e6637-94ce-4302-924c-501d1d9f4a58",
+   "title": "Staff Software Engineer - TazWorks",
+   "company": "MeridianLink",
+   "location": "US Remote",
+   "salary": "$126K \u2013 $214.9K \u2022 Offers Bonus",
+   "skills": [],
    "posted": "2026-12-30",
-   "apply": "https://www.refurbed.de/jobs/?gh_jid=5079465101",
-   "source": "Greenhouse"
+   "apply": "https://jobs.ashbyhq.com/meridianlink/bf4e6637-94ce-4302-924c-501d1d9f4a58/application",
+   "source": "Ashby"
   },
   {
-   "id": "gh-7960413",
+   "id": "gh-7982331",
    "title": "Specialist Seller, Enterprise Core (AI Products)",
    "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX",
+   "location": "Remote - NY",
    "salary": "$222k\u2013$278k",
    "skills": [
     "AI"
    ],
    "posted": "2026-12-29",
-   "apply": "https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413",
+   "apply": "https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8487415",
-   "title": "VP, Engineering",
-   "company": "Mozilla",
-   "location": "Remote US",
-   "salary": "$265k\u2013$300k",
-   "skills": [],
-   "posted": "2026-12-15",
-   "apply": "https://job-boards.greenhouse.io/mozilla/jobs/8487415",
+   "id": "gh-7852183",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "Atlanta, Georgia, United States; Remote - FL; Remote - PA",
+   "salary": "$165k\u2013$295k",
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-29",
+   "apply": "https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8155412",
-   "title": "Sr. Solutions Architect",
-   "company": "phData",
-   "location": "US - Remote",
-   "salary": null,
+   "id": "gh-8961303002",
+   "title": "Senior Technical Support Engineer",
+   "company": "Ping Identity",
+   "location": "USA - Remote ",
+   "salary": "$80k\u2013$100k",
    "skills": [],
-   "posted": "2026-12-09",
-   "apply": "https://www.phdata.io/jobs?gh_jid=8155412",
+   "posted": "2026-12-10",
+   "apply": "https://job-boards.greenhouse.io/pingidentity/jobs/8961303002",
    "source": "Greenhouse"
   }
  ]
