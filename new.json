@@ -1,26 +1,41 @@
 {
- "generated_at": "2026-12-31T03:55:04.701412+00:00",
+ "generated_at": "2026-12-31T12:07:47.201067+00:00",
  "new": [
   {
-   "id": "gh-8511390",
-   "title": "Senior Solutions Engineer, Okta",
-   "company": "Okta",
-   "location": "San Francisco, CA, United States; US Remote West Coast",
-   "salary": "$204k\u2013$306k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390",
+   "id": "gh-7960413",
+   "title": "Specialist Seller, Enterprise Core (AI Products)",
+   "company": "Samsara",
+   "location": "Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX",
+   "salary": "$222k\u2013$278k",
+   "skills": [
+    "AI"
+   ],
+   "posted": "2026-12-29",
+   "apply": "https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-7917880",
-   "title": "Technical Solutions Engineer",
-   "company": "Stripe",
-   "location": "Remote - US",
-   "salary": null,
+   "id": "gh-8205139",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "Remote - DC",
+   "salary": "$165k\u2013$295k",
+   "skills": [
+    "Security"
+   ],
+   "posted": "2026-12-29",
+   "apply": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-8214600003",
+   "title": "Manager, Technical Enablement",
+   "company": "Fivetran",
+   "location": "Remote, Texas, United States, AMER",
+   "salary": "$150k\u2013$188k",
    "skills": [],
-   "posted": "2026-12-15",
-   "apply": "https://stripe.com/jobs/search?gh_jid=7917880",
+   "posted": "2026-12-23",
+   "apply": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
    "source": "Greenhouse"
   }
  ]
