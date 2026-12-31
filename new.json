@@ -1,109 +1,26 @@
 {
- "generated_at": "2026-12-30T23:41:41.556662+00:00",
+ "generated_at": "2026-12-31T03:55:04.701412+00:00",
  "new": [
   {
-   "id": "gh-8509745",
-   "title": "Sr Solutions Architect",
-   "company": "BeyondTrust",
-   "location": "Remote United States",
+   "id": "gh-8511390",
+   "title": "Senior Solutions Engineer, Okta",
+   "company": "Okta",
+   "location": "San Francisco, CA, United States; US Remote West Coast",
+   "salary": "$204k\u2013$306k",
+   "skills": [],
+   "posted": "2026-12-23",
+   "apply": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390",
+   "source": "Greenhouse"
+  },
+  {
+   "id": "gh-7917880",
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "location": "Remote - US",
    "salary": null,
    "skills": [],
-   "posted": "2026-12-30",
-   "apply": "https://job-boards.greenhouse.io/beyondtrust/jobs/8509745",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-6188228004",
-   "title": "Senior Infrastructure Engineer",
-   "company": "Fingerprint",
-   "location": "Remote",
-   "salary": "$152k\u2013$205k",
-   "skills": [],
-   "posted": "2026-12-30",
-   "apply": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188228004",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-6191953004",
-   "title": "Senior Site Reliability Engineer",
-   "company": "Fingerprint",
-   "location": "Remote",
-   "salary": "$152k\u2013$205k",
-   "skills": [],
-   "posted": "2026-12-30",
-   "apply": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6191953004",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-6262815004",
-   "title": "1192 - Sr. BIM Software Developer",
-   "company": "GoFasti",
-   "location": "Remote",
-   "salary": null,
-   "skills": [],
-   "posted": "2026-12-30",
-   "apply": "https://careers.gofasti.com/job-application/6262815004?gh_jid=6262815004",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-3612e175-40d9-4b48-b024-07317a68f169",
-   "title": "Senior Product Manager, Core Product (5M to 50M users)",
-   "company": "Jerry.ai",
-   "location": "San Francisco Bay Area",
-   "salary": "$160K \u2013 $210K \u2022 Offers Equity",
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-30",
-   "apply": "https://jobs.ashbyhq.com/Jerry.ai/3612e175-40d9-4b48-b024-07317a68f169/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-bf4e6637-94ce-4302-924c-501d1d9f4a58",
-   "title": "Staff Software Engineer - TazWorks",
-   "company": "MeridianLink",
-   "location": "US Remote",
-   "salary": "$126K \u2013 $214.9K \u2022 Offers Bonus",
-   "skills": [],
-   "posted": "2026-12-30",
-   "apply": "https://jobs.ashbyhq.com/meridianlink/bf4e6637-94ce-4302-924c-501d1d9f4a58/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-7982331",
-   "title": "Specialist Seller, Enterprise Core (AI Products)",
-   "company": "Samsara",
-   "location": "Remote - NY",
-   "salary": "$222k\u2013$278k",
-   "skills": [
-    "AI"
-   ],
-   "posted": "2026-12-29",
-   "apply": "https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-7852183",
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - FL; Remote - PA",
-   "salary": "$165k\u2013$295k",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-29",
-   "apply": "https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "gh-8961303002",
-   "title": "Senior Technical Support Engineer",
-   "company": "Ping Identity",
-   "location": "USA - Remote ",
-   "salary": "$80k\u2013$100k",
-   "skills": [],
-   "posted": "2026-12-10",
-   "apply": "https://job-boards.greenhouse.io/pingidentity/jobs/8961303002",
+   "posted": "2026-12-15",
+   "apply": "https://stripe.com/jobs/search?gh_jid=7917880",
    "source": "Greenhouse"
   }
  ]
