@@ -1,250 +1,78 @@
 {
- "generated_at": "2026-12-31T19:56:05.973447+00:00",
+ "generated_at": "2027-01-01T01:20:17.558566+00:00",
  "new": [
   {
-   "id": "ab-9ad6e983-e9bd-48e0-998b-521488ab70ca",
-   "title": "Machine Learning Engineer",
-   "company": "Clera",
-   "location": "United States (Remote)",
-   "salary": "$175K \u2013 $180K",
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/Clera/9ad6e983-e9bd-48e0-998b-521488ab70ca/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-76a656f0-ff11-48cb-b4c6-081f4a140383",
-   "title": "Senior Solutions Engineer",
-   "company": "Clera",
-   "location": "Chicago",
-   "salary": "$140K \u2013 $180K",
-   "skills": [],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/Clera/76a656f0-ff11-48cb-b4c6-081f4a140383/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-8246915003",
-   "title": "Security Engineering Manager",
-   "company": "Engine",
-   "location": "Remote - US",
-   "salary": "$191k\u2013$225k",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://job-boards.greenhouse.io/engine/jobs/8246915003",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-042ca3d3-1826-44ab-bbec-d34514728eeb",
-   "title": "DevOps Engineer",
-   "company": "Hudu",
-   "location": "United States",
-   "salary": "$90K \u2013 $120K",
-   "skills": [
-    "DevOps"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-97fa671e-c817-4317-b953-d56fde9d6a54",
-   "title": "Product Manager II, Core Product",
-   "company": "Jerry.ai",
-   "location": "Palo Alto, California",
-   "salary": "$140K \u2013 $180K \u2022 Offers Equity",
+   "id": "ab-bb8fac5c-3b3f-4cb8-b0fe-3c889090e9d7",
+   "title": "Product Manager, Developer Tools",
+   "company": "Lumin Digital",
+   "location": "Remote - United States",
+   "salary": "$157K \u2013 $177K \u2022 Offers Bonus",
    "skills": [
     "Product"
    ],
    "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/Jerry.ai/97fa671e-c817-4317-b953-d56fde9d6a54/application",
+   "apply": "https://jobs.ashbyhq.com/lumin-digital/bb8fac5c-3b3f-4cb8-b0fe-3c889090e9d7/application",
    "source": "Ashby"
   },
   {
-   "id": "ab-791eb4db-8cbb-4dc7-8f89-ccf47afa6768",
-   "title": "Senior Product Manager, Retention (5M to 50M users)",
-   "company": "Jerry.ai",
-   "location": "San Francisco Bay Area",
-   "salary": "$160K \u2013 $210K \u2022 Offers Equity",
+   "id": "gh-4767755005",
+   "title": "Product Manager, Client Services",
+   "company": "RVO Health",
+   "location": "Remote- US",
+   "salary": "$80k\u2013$100k",
    "skills": [
     "Product"
    ],
    "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/Jerry.ai/791eb4db-8cbb-4dc7-8f89-ccf47afa6768/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-bea5d5e5-bfac-4331-a1f8-d50bb7fea980",
-   "title": "Senior Product Manager, Core Product (5M to 50M users)",
-   "company": "Jerry.ai",
-   "location": "San Francisco Bay Area",
-   "salary": "$160K \u2013 $210K \u2022 Offers Equity",
-   "skills": [
-    "Product"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/Jerry.ai/bea5d5e5-bfac-4331-a1f8-d50bb7fea980/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-3578d06e-edb9-4817-8aa2-6ad9f26958d0",
-   "title": "Staff Data Scientist (growth-stage startup)",
-   "company": "Jerry.ai",
-   "location": "New York, New York",
-   "salary": "$200K \u2013 $230K \u2022 Offers Equity",
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/Jerry.ai/3578d06e-edb9-4817-8aa2-6ad9f26958d0/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-4573655009",
-   "title": "Electrical Engineer (PE Required)",
-   "company": "Meade",
-   "location": "Remote",
-   "salary": "$117k\u2013$145k",
-   "skills": [],
-   "posted": "2026-12-31",
-   "apply": "https://job-boards.greenhouse.io/meadeengineeringinc/jobs/4573655009",
+   "apply": "https://job-boards.greenhouse.io/rvohealth/jobs/4767755005",
    "source": "Greenhouse"
   },
   {
-   "id": "ab-eed9da6e-bfb9-443c-a06e-a70c3c3ab8d4",
-   "title": "Data Analytics Consultant",
-   "company": "MeridianLink",
-   "location": "US Remote",
-   "salary": "$69,840 \u2013 $96,000",
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/meridianlink/eed9da6e-bfb9-443c-a06e-a70c3c3ab8d4/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-45fc3e3a-475c-49d9-ab81-6468b8231eff",
-   "title": "Software Engineer II - Java",
-   "company": "MeridianLink",
-   "location": "US Remote",
-   "salary": "$84,480 \u2013 $133,400",
-   "skills": [
-    "Java"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-25b72274-b092-4e12-ac33-835330ed9028",
-   "title": "Software Engineering Manager, Insurance (Hands-On)",
-   "company": "NerdWallet",
-   "location": "NerdWallet US",
-   "salary": "$160K \u2013 $294K \u2022 Offers Equity",
+   "id": "ab-32d2e296-7c5f-49db-b0e0-8bd01965ee18",
+   "title": "SAP Integration Architect",
+   "company": "Tessera Labs",
+   "location": "Remote in the U.S.",
+   "salary": "$150K \u2013 $210K \u2022 Offers Equity",
    "skills": [],
    "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/nerdwallet/25b72274-b092-4e12-ac33-835330ed9028/application",
+   "apply": "https://jobs.ashbyhq.com/tessera-labs/32d2e296-7c5f-49db-b0e0-8bd01965ee18/application",
    "source": "Ashby"
   },
   {
-   "id": "gh-8015921003",
-   "title": "Senior Software Engineer - Infrastructure",
-   "company": "Octane",
-   "location": "Remote",
-   "salary": "$155k\u2013$175k",
-   "skills": [],
-   "posted": "2026-12-31",
-   "apply": "https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8015921003",
+   "id": "gh-7982336",
+   "title": "Specialist Seller, Enterprise Core (AI Products)",
+   "company": "Samsara",
+   "location": "Remote - DC",
+   "salary": "$222k\u2013$278k",
+   "skills": [
+    "AI"
+   ],
+   "posted": "2026-12-29",
+   "apply": "https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8197643003",
-   "title": "Software Engineer II",
-   "company": "Octane",
-   "location": "Remote",
-   "salary": "$105k\u2013$130k",
-   "skills": [],
-   "posted": "2026-12-31",
-   "apply": "https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8197643003",
-   "source": "Greenhouse"
-  },
-  {
-   "id": "ab-d7c8e4ee-3e30-4f18-9c91-bd2798cf6042",
-   "title": "Technical Account Manager",
-   "company": "SewerAI Corporation",
-   "location": "Remote",
-   "salary": "$90K \u2013 $100K \u2022 Up to $120,000 OTE",
-   "skills": [],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/sewer-ai/d7c8e4ee-3e30-4f18-9c91-bd2798cf6042/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-0f3d3e30-5264-4732-bcdb-11e69946f216",
-   "title": "Senior Cyber Security Consultant, Cyber Resilience",
-   "company": "TRM Labs",
-   "location": "United States",
-   "salary": "$140K \u2013 $228K \u2022 Offers Equity",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/trm-labs/0f3d3e30-5264-4732-bcdb-11e69946f216/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-feb81b53-d916-4cb2-b707-7accc85e5e90",
-   "title": "Senior Software Engineer, Data Governance (US)",
-   "company": "TRM Labs",
-   "location": "United States",
-   "salary": null,
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "ab-547014c6-86c0-4e3c-b817-2eb8f3621eae",
-   "title": "Staff Software Engineer, Data Governance (US)",
-   "company": "TRM Labs",
-   "location": "United States",
-   "salary": null,
-   "skills": [
-    "Data"
-   ],
-   "posted": "2026-12-31",
-   "apply": "https://jobs.ashbyhq.com/trm-labs/547014c6-86c0-4e3c-b817-2eb8f3621eae/application",
-   "source": "Ashby"
-  },
-  {
-   "id": "gh-7852183",
+   "id": "gh-8205139",
    "title": "Staff Application Security Engineer",
    "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - FL; Remote - PA",
+   "location": "Remote - DC",
    "salary": "$165k\u2013$295k",
    "skills": [
     "Security"
    ],
    "posted": "2026-12-29",
-   "apply": "https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183",
+   "apply": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8397585",
-   "title": "Customer Solutions Engineer, Zuora + Workday Financial Management (FINS)",
-   "company": "Zuora",
-   "location": "Remote - United States",
-   "salary": "$142k\u2013$251k",
+   "id": "gh-6948361",
+   "title": "Senior Solutions Engineer, Okta",
+   "company": "Okta",
+   "location": "US Remote East Coast",
+   "salary": "$204k\u2013$280k",
    "skills": [],
-   "posted": "2026-12-11",
-   "apply": "https://boards.greenhouse.io/zuora/jobs/8397585?gh_jid=8397585",
+   "posted": "2026-12-15",
+   "apply": "https://www.okta.com/company/careers/job-listing/?gh_jid=6948361",
    "source": "Greenhouse"
   }
  ]
