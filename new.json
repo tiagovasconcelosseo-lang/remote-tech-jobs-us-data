@@ -1,28 +1,28 @@
 {
- "generated_at": "2027-01-02T03:17:32.196328+00:00",
+ "generated_at": "2027-01-02T10:44:56.317823+00:00",
  "new": [
   {
-   "id": "gh-7852183",
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "Atlanta, Georgia, United States; Remote - FL; Remote - PA",
-   "salary": "$165k\u2013$295k",
-   "skills": [
-    "Security"
-   ],
-   "posted": "2026-12-29",
-   "apply": "https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183",
+   "id": "gh-6306836004",
+   "title": "Lead Quality Engineer",
+   "company": "Natera",
+   "location": "US Remote",
+   "salary": "$164k\u2013$205k",
+   "skills": [],
+   "posted": "2027-01-02",
+   "apply": "https://job-boards.greenhouse.io/natera/jobs/6306836004",
    "source": "Greenhouse"
   },
   {
-   "id": "gh-8214589003",
-   "title": "Manager, Technical Enablement",
-   "company": "Fivetran",
-   "location": "Remote, New York, United States, AMER",
-   "salary": "$158k\u2013$198k",
-   "skills": [],
-   "posted": "2026-12-23",
-   "apply": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
+   "id": "gh-8240355",
+   "title": "Staff Machine Learning Engineer",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Remote, US",
+   "salary": "$189k\u2013$389k",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted": "2026-12-18",
+   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
    "source": "Greenhouse"
   }
  ]
